@@ -43,7 +43,7 @@
     <value>हटाएँ (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>सभी हटाएँ (Shift+Delete)</value>
+    <value>सभी हटाएँ (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>प्रभाव की तीव्रता</value>
@@ -373,10 +373,10 @@
     <value>चिपकाएँ</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>छवि को स्क्रीन पर पिन करें (Ctrl+P)</value>
+    <value>छवि को स्क्रीन पर पिन करें (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>छवि प्रिंट करें... (Ctrl+Shift+P)</value>
+    <value>छवि प्रिंट करें... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>अनुपात</value>
@@ -1306,7 +1306,7 @@
     <value>आकार: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - छवि संपादक</value>
+    <value>DSCapture - छवि संपादक</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>पृष्ठभूमि:</value>

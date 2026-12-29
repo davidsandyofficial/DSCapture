@@ -365,7 +365,7 @@
     <value>Kolory standardowe</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Selektor kolorów</value>
+    <value>DSCapture - Selektor kolorów</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Żółty %</value>
@@ -431,7 +431,7 @@
     <value>Instaluj</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Pobieraj aktualizacje ShareX i inne wymagane pliki.</value>
+    <value>Pobieraj aktualizacje DSCapture i inne wymagane pliki.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Pobierz</value>
@@ -443,12 +443,12 @@
     <value>Nieprawidłowy podpis cyfrowy</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>System Windows nie mógł zweryfikować prawidłowego podpisu cyfrowego pobranego instalatora. Plik mógł zostać zmodyfikowany lub może nie być oficjalnym instalatorem ShareX.
+    <value>System Windows nie mógł zweryfikować prawidłowego podpisu cyfrowego pobranego instalatora. Plik mógł zostać zmodyfikowany lub może nie być oficjalnym instalatorem DSCapture.
 
 Czy mimo to chcesz go uruchomić?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Pobieranie plików</value>
+    <value>DSCapture - Pobieranie plików</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Rozmiar absolutny</value>
@@ -505,7 +505,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Wyślij raport o błędzie</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Błąd</value>
+    <value>DSCapture - Błąd</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Wystąpił nieoczekiwany błąd.</value>
@@ -551,6 +551,33 @@ Czy mimo to chcesz go uruchomić?</value>
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>Palette quantizer grayscale 256 kolorów</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>Przechwyć aktywne okno bez paska tytułu i obramowania</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>Przechwyć aktywne okno w wybranym rozmiarze</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>Przechwyć aktywne okno z zamianą czerni i bieli</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>Przechwyć obszar odręczny</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>Przechwyć cały ekran z zamianą czerni i bieli</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>Przechwyć wiele obszarów</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>Przesuń ostatni obszar i przechwyć</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>Powtórz ostatnie przechwycenie</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>Przechwyć okno lub kontrolkę</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>Barwa: {0:0.0}°, Nasycenie: {1:0.0}%, Jasność: {2:0.0}%</value>
@@ -670,7 +697,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Przeciągnij i upuść przesyłanie</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>Zamknij ShareX</value>
+    <value>Zamknij DSCapture</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Prześlij plik</value>
@@ -898,7 +925,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Otwórz obraz</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Przeglądarka obrazów</value>
+    <value>DSCapture - Przeglądarka obrazów</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Duży kwadrat</value>
@@ -922,7 +949,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Wejście</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Anuluj</value>
@@ -949,7 +976,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Wyjście</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Wykryj automatycznie</value>
@@ -1042,7 +1069,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Podgląd...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Opcje drukowania</value>
+    <value>DSCapture - Opcje drukowania</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 dzień</value>
@@ -1390,7 +1417,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Dostępna jest aktualizacja</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Dostępna jest aktualizacja ShareX</value>
+    <value>Dostępna jest aktualizacja DSCapture</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Wyświetl dziennik zmian</value>

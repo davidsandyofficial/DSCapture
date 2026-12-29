@@ -2,6 +2,9 @@
   <PropertyGroup>
     <TargetFramework>net11.0-windows10.0.22621.0</TargetFramework>
     <OutputType>WinExe</OutputType>
+    <!-- The project and its namespaces keep the upstream name, so upstream changes stay easy to merge. -->
+    <AssemblyName>DSCapture</AssemblyName>
+    <RootNamespace>ShareX</RootNamespace>
     <ApplicationIcon>ShareX_Icon.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <Description>Screen capture, file sharing and productivity tool</Description>
@@ -14,7 +17,7 @@
     <PublishReadyToRun>true</PublishReadyToRun>
   </PropertyGroup>
   <!--
-    Precompile only ShareX assemblies, which CI signs after publishing.
+    Precompile only DSCapture and ShareX assemblies, which CI signs after publishing.
     Recompiling third party assemblies would replace their files and strip the publishers' signatures.
   -->
   <Target Name="ExcludeThirdPartyAssembliesFromReadyToRun"
@@ -22,7 +25,7 @@
           DependsOnTargets="_ComputeAssembliesToPostprocessOnPublish">
     <ItemGroup>
       <_ThirdPartyReadyToRunAssembly Include="@(ResolvedFileToPublish)"
-                                     Condition="'%(ResolvedFileToPublish.PostprocessAssembly)' == 'true' and !$([System.String]::Copy('%(ResolvedFileToPublish.Filename)').StartsWith('ShareX', StringComparison.OrdinalIgnoreCase))" />
+                                     Condition="'%(ResolvedFileToPublish.PostprocessAssembly)' == 'true' and !$([System.String]::Copy('%(ResolvedFileToPublish.Filename)').StartsWith('ShareX', StringComparison.OrdinalIgnoreCase)) and !$([System.String]::Copy('%(ResolvedFileToPublish.Filename)').StartsWith('DSCapture', StringComparison.OrdinalIgnoreCase))" />
       <PublishReadyToRunExclude Include="@(_ThirdPartyReadyToRunAssembly->'%(Filename)%(Extension)')" />
     </ItemGroup>
   </Target>

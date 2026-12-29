@@ -107,7 +107,7 @@ public partial class ErrorWindow : Window
 
     private void OnQuitClick(object? sender, RoutedEventArgs e)
     {
-        DebugHelper.WriteLine("ShareX closing. Reason: Unhandled exception.");
+        DebugHelper.WriteLine("DSCapture closing. Reason: Unhandled exception.");
         Close();
         AvaloniaBootstrapper.Shutdown();
     }

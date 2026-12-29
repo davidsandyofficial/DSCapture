@@ -43,7 +43,7 @@
     <value>Șterge (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Șterge tot (Shift+Delete)</value>
+    <value>Șterge tot (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Intensitate efect</value>
@@ -373,10 +373,10 @@ Clipboardul nu conține nicio imagine.</value>
     <value>Lipire</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Fixează imaginea pe ecran (Ctrl+P)</value>
+    <value>Fixează imaginea pe ecran (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Imprimare imagine... (Ctrl+Shift+P)</value>
+    <value>Imprimare imagine... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Raport</value>
@@ -1306,7 +1306,7 @@ Clipboardul nu conține nicio imagine.</value>
     <value>Dimensiune: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor de imagini</value>
+    <value>DSCapture - Editor de imagini</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Fundal:</value>

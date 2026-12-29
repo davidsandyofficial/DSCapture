@@ -86,7 +86,7 @@
                     <iconControls:IconPresenter Icon="{x:Static editorTheming:EditorIcons.ActionDelete}"/>
                 </MenuItem.Icon>
             </MenuItem>
-            <MenuItem Header="{x:Static res:Strings.EditorView_Deleteall}" Command="{Binding ClearAnnotationsCommand}" InputGesture="Shift+Delete">
+            <MenuItem Header="{x:Static res:Strings.EditorView_Deleteall}" Command="{Binding ClearAnnotationsCommand}" InputGesture="Ctrl+Shift+Delete">
                 <MenuItem.Icon>
                     <iconControls:IconPresenter Icon="{x:Static editorTheming:EditorIcons.ActionClearAll}"/>
                 </MenuItem.Icon>

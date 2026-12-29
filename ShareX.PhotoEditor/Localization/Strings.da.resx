@@ -1909,7 +1909,7 @@
     <value>Flyt bagerst</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Send til ShareX (opgaver efter optagelse)</value>
+    <value>Send til DSCapture (opgaver efter optagelse)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Angiv skriftstørrelse</value>
@@ -1927,7 +1927,7 @@
     <value>Form {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Del med ShareX</value>
+    <value>Del med DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Vis</value>
@@ -2047,7 +2047,7 @@
     <value>Fjern sammenkædning af lag</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Upload med ShareX</value>
+    <value>Upload med DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Lodret</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoeditor - ShareX</value>
+    <value>{0} - Fotoeditor - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Gem ikke</value>
@@ -3385,7 +3385,7 @@
     <value>Visning: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoeditor</value>
+    <value>DSCapture - Fotoeditor</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Underinddelinger:</value>

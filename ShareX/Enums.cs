@@ -373,7 +373,26 @@ namespace ShareX
         [Category(EnumExtensions.HotkeyType_Category_Other)]
         ExitShareX,
         [Category(EnumExtensions.HotkeyType_Category_Tools)]
-        AnimatedGifTrimmer
+        AnimatedGifTrimmer,
+        // Screen capture (DSCapture)
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        ActiveWindowClientArea,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        ActiveWindowCustomSize,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        ActiveWindowReversed,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        FullscreenReversed,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        FreehandRegion,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        MultiRegion,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        WindowOrControl,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        PanLastRegion,
+        [Category(EnumExtensions.HotkeyType_Category_ScreenCapture)]
+        RepeatLastCapture
     }
 
     public enum ToastClickAction // Localized

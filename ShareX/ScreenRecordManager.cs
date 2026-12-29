@@ -127,7 +127,7 @@ namespace ShareX
             if (!useNative && !taskSettings.CaptureSettings.FFmpegOptions.IsSourceSelected)
             {
                 MessageBox.Show(Strings.FFmpeg_FFmpeg_video_and_audio_source_both_can_t_be__None__,
-                    "ShareX - " + Strings.FFmpeg_FFmpeg_error, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    "DSCapture - " + Strings.FFmpeg_FFmpeg_error, MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -212,7 +212,7 @@ namespace ShareX
                 {
                     IsRecording = false;
                     DebugHelper.WriteException(ex);
-                    MessageBox.Show(ex.Message, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show(ex.Message, "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
                 finally
@@ -398,7 +398,7 @@ namespace ShareX
                     if (useNative)
                     {
                         abortRequested = true;
-                        recordForm.InvokeSafe(() => MessageBox.Show(e.Message, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Error));
+                        recordForm.InvokeSafe(() => MessageBox.Show(e.Message, "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Error));
                     }
                 }
 

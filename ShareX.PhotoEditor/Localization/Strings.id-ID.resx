@@ -1909,7 +1909,7 @@
     <value>Kirim ke belakang</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Kirim ke ShareX (tugas setelah tangkapan)</value>
+    <value>Kirim ke DSCapture (tugas setelah tangkapan)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Atur ukuran font</value>
@@ -1927,7 +1927,7 @@
     <value>Bentuk {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Bagikan dengan ShareX</value>
+    <value>Bagikan dengan DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Tampilkan</value>
@@ -2047,7 +2047,7 @@
     <value>Lepaskan tautan lapisan</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Unggah dengan ShareX</value>
+    <value>Unggah dengan DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertikal</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor foto - ShareX</value>
+    <value>{0} - Editor foto - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Jangan simpan</value>
@@ -3385,7 +3385,7 @@
     <value>Tampilan: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor foto</value>
+    <value>DSCapture - Editor foto</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Subdivisi:</value>

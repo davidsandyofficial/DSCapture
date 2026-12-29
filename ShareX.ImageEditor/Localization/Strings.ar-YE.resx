@@ -43,7 +43,7 @@
     <value>حذف (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>حذف الكل (Shift+Delete)</value>
+    <value>حذف الكل (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>قوة التأثير</value>
@@ -373,10 +373,10 @@
     <value>لصق</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>تثبيت الصورة على الشاشة (Ctrl+P)</value>
+    <value>تثبيت الصورة على الشاشة (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>طباعة الصورة... (Ctrl+Shift+P)</value>
+    <value>طباعة الصورة... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>النسبة</value>
@@ -1306,7 +1306,7 @@
     <value>الحجم: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - محرر الصور</value>
+    <value>DSCapture - محرر الصور</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>الخلفية:</value>

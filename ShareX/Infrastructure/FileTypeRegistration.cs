@@ -35,12 +35,12 @@ internal static class FileTypeRegistration
             return;
         }
 
-        if (!IntegrationHelpers.CheckCustomUploaderExtension())
+        if (IntegrationHelpers.CanRegisterCustomUploaderExtension() && !IntegrationHelpers.CheckCustomUploaderExtension())
         {
             IntegrationHelpers.CreateCustomUploaderExtension(true);
         }
 
-        if (!IntegrationHelpers.CheckImageEffectExtension())
+        if (IntegrationHelpers.CanRegisterImageEffectExtension() && !IntegrationHelpers.CheckImageEffectExtension())
         {
             IntegrationHelpers.CreateImageEffectExtension(true);
         }

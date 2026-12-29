@@ -57,6 +57,21 @@ public sealed class AvaloniaRegionCaptureRequest
     /// </summary>
     public bool AllowMultipleRegions { get; init; }
 
+    /// <summary>Shape the region tool starts with.</summary>
+    public RegionShape InitialShape { get; init; } = RegionShape.Rectangle;
+
+    /// <summary>Selects several regions even when <see cref="RegionCaptureOptions.MultiRegionMode"/> is off.</summary>
+    public bool ForceMultiRegion { get; init; }
+
+    /// <summary>Detects windows and controls even when the saved options turn that off.</summary>
+    public bool ForceWindowDetection { get; init; }
+
+    /// <summary>
+    /// Desktop rectangle that is selected when the capture opens, or empty. The arrow keys then move it, and it is
+    /// captured with Enter or a double click, never with quick capture.
+    /// </summary>
+    public Rectangle InitialSelection { get; init; }
+
     /// <summary>Optional captured cursor bitmap. Ownership transfers to the capture window.</summary>
     public SKBitmap? CursorBitmap { get; init; }
 

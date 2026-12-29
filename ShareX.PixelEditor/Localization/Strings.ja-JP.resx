@@ -1795,9 +1795,9 @@
     <value>ピクセルエディター</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - ピクセルエディター</value>
+    <value>DSCapture - ピクセルエディター</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - ピクセルエディター</value>
+    <value>{0} - DSCapture - ピクセルエディター</value>
   </data>
 </root>

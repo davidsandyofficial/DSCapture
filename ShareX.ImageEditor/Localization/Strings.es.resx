@@ -43,7 +43,7 @@
     <value>Eliminar (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Eliminar todo (Shift+Delete)</value>
+    <value>Eliminar todo (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Intensidad del efecto</value>
@@ -373,10 +373,10 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Pegar</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Fijar imagen en la pantalla (Ctrl+P)</value>
+    <value>Fijar imagen en la pantalla (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Imprimir imagen... (Ctrl+Shift+P)</value>
+    <value>Imprimir imagen... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Proporción</value>
@@ -1306,7 +1306,7 @@ El portapapeles no contiene ninguna imagen.</value>
     <value>Tamaño: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor de imágenes</value>
+    <value>DSCapture - Editor de imágenes</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Fondo:</value>

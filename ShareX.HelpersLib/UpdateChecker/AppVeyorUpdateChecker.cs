@@ -39,8 +39,8 @@ namespace ShareX.HelpersLib
             {
                 AppVeyor appveyor = new AppVeyor()
                 {
-                    AccountName = "ShareX",
-                    ProjectSlug = "sharex"
+                    AccountName = Links.ForkOwner,
+                    ProjectSlug = "dscapture"
                 };
 
                 AppVeyorProject project = await appveyor.GetProjectByBranch(Branch);

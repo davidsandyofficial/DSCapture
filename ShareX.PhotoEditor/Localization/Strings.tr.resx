@@ -1909,7 +1909,7 @@
     <value>En arkaya gönder</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>ShareX'e gönder (yakalama sonrası görevler)</value>
+    <value>DSCapture'e gönder (yakalama sonrası görevler)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Yazı tipi boyutunu ayarla</value>
@@ -1927,7 +1927,7 @@
     <value>Şekil {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>ShareX ile paylaş</value>
+    <value>DSCapture ile paylaş</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Göster</value>
@@ -2047,7 +2047,7 @@
     <value>Katman bağlantısını kaldır</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>ShareX ile yükle</value>
+    <value>DSCapture ile yükle</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Dikey</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Belge: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoğraf düzenleyici - ShareX</value>
+    <value>{0} - Fotoğraf düzenleyici - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Kaydetme</value>
@@ -3385,7 +3385,7 @@
     <value>Görünüm: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoğraf düzenleyici</value>
+    <value>DSCapture - Fotoğraf düzenleyici</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Alt bölümler:</value>

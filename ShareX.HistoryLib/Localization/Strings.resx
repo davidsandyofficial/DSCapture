@@ -325,10 +325,10 @@
     <value>Settings</value>
   </data>
   <data name="HistoryWindows_ShareX_History" xml:space="preserve">
-    <value>ShareX - History</value>
+    <value>DSCapture - History</value>
   </data>
   <data name="HistoryWindows_ShareX_Image_History" xml:space="preserve">
-    <value>ShareX - Image History</value>
+    <value>DSCapture - Image History</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>Shortened URL</value>
@@ -617,7 +617,7 @@
     <comment>Stats section heading for the chart by hour.</comment>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Stats</value>
+    <value>DSCapture - Stats</value>
     <comment>Stats window title.</comment>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">

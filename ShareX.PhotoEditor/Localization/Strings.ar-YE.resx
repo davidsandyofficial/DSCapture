@@ -1909,7 +1909,7 @@
     <value>إرسال إلى الخلف</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>إرسال إلى ShareX (مهام ما بعد الالتقاط)</value>
+    <value>إرسال إلى DSCapture (مهام ما بعد الالتقاط)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>تعيين حجم الخط</value>
@@ -1927,7 +1927,7 @@
     <value>شكل {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>مشاركة عبر ShareX</value>
+    <value>مشاركة عبر DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>إظهار</value>
@@ -2047,7 +2047,7 @@
     <value>إلغاء ربط الطبقات</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>رفع باستخدام ShareX</value>
+    <value>رفع باستخدام DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>عمودي</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   المستند: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - محرر الصور - ShareX</value>
+    <value>{0} - محرر الصور - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>عدم الحفظ</value>
@@ -3385,7 +3385,7 @@
     <value>العرض: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - محرر الصور</value>
+    <value>DSCapture - محرر الصور</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>التقسيمات الفرعية:</value>

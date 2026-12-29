@@ -1909,7 +1909,7 @@
     <value>Do pozadí</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Odeslat do ShareX (úlohy po zachycení)</value>
+    <value>Odeslat do DSCapture (úlohy po zachycení)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Nastavit velikost písma</value>
@@ -1927,7 +1927,7 @@
     <value>Tvar {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Sdílet pomocí ShareX</value>
+    <value>Sdílet pomocí DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Zobrazit</value>
@@ -2047,7 +2047,7 @@
     <value>Odpojit vrstvy</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Nahrát pomocí ShareX</value>
+    <value>Nahrát pomocí DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Svisle</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor fotografií - ShareX</value>
+    <value>{0} - Editor fotografií - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Neukládat</value>
@@ -3385,7 +3385,7 @@
     <value>Zobrazení: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor fotografií</value>
+    <value>DSCapture - Editor fotografií</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Dílčí dělení:</value>

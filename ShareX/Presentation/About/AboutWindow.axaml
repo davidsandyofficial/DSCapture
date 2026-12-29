@@ -48,11 +48,11 @@
                                    VerticalAlignment="Top"
                                    Stretch="Uniform"/>
                             <TextBlock x:Name="BrandText"
-                                       Text="ShareX"
+                                       Text="DSCapture"
                                        Margin="0,225,0,0"
                                        HorizontalAlignment="Center"
                                        VerticalAlignment="Top"
-                                       FontSize="50"
+                                       FontSize="42"
                                        FontWeight="Bold"
                                        Foreground="{DynamicResource ShareX.Brush.Text}"/>
                             <Canvas x:Name="ClickerOverlay" IsHitTestVisible="False"/>

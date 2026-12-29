@@ -202,7 +202,7 @@ internal static class DisplayDiagnosticsCollector
 
     private static void AppendHeader(StringBuilder report)
     {
-        report.AppendLine("ShareX display diagnostics");
+        report.AppendLine("DSCapture display diagnostics");
         report.AppendLine(new string('=', 26));
         Line(report, "Generated", DateTimeOffset.Now.ToString("yyyy-MM-dd HH:mm:ss zzz", CultureInfo.InvariantCulture));
         report.AppendLine();
@@ -210,7 +210,7 @@ internal static class DisplayDiagnosticsCollector
 
     private static void AppendApplication(StringBuilder report)
     {
-        Section(report, "ShareX");
+        Section(report, "DSCapture");
         Line(report, "Version", ApplicationInfo.VersionText);
         Line(report, "Build", ApplicationInfo.Build.ToString());
         Line(report, "Elevated", YesNo(StartupOptions.IsAdmin));
@@ -251,7 +251,7 @@ internal static class DisplayDiagnosticsCollector
         Line(report, "Thread DPI awareness", awareness);
         if (!awareness.StartsWith("Per-monitor v2", StringComparison.Ordinal))
         {
-            findings.Add($"ShareX is not running per-monitor v2 DPI aware ({awareness}). Capture coordinates can be scaled by Windows.");
+            findings.Add($"DSCapture is not running per-monitor v2 DPI aware ({awareness}). Capture coordinates can be scaled by Windows.");
         }
 
         uint? systemDpi = DisplayDiagnosticsNative.GetDpiForSystem();
@@ -265,7 +265,7 @@ internal static class DisplayDiagnosticsCollector
         string layers = $"{userLayers} {machineLayers}";
         if (layers.Contains("DPI", StringComparison.OrdinalIgnoreCase))
         {
-            findings.Add("A Windows compatibility setting overrides high DPI scaling for ShareX.exe (Properties > Compatibility > " +
+            findings.Add("A Windows compatibility setting overrides high DPI scaling for DSCapture.exe (Properties > Compatibility > " +
                 "Change high DPI settings). Turn it off and test again.");
         }
 
@@ -308,7 +308,7 @@ internal static class DisplayDiagnosticsCollector
         Line(report, "GDI virtual screen", Format(gdi));
         Line(report, "Monitor bounds combined", Format(nativeUnion));
         Line(report, "Avalonia screens combined", Format(avaloniaUnion));
-        Line(report, "ShareX capture bounds", Format(shareXBounds));
+        Line(report, "DSCapture capture bounds", Format(shareXBounds));
         Line(report, "Monitor count", $"GDI {DisplayDiagnosticsNative.GetSystemMetric(DisplayDiagnosticsNative.SM_CMONITORS)}, " +
             $"enumerated {monitors.Count}, Avalonia {screens.Count}");
         Line(report, "Same display format", YesNo(DisplayDiagnosticsNative.GetSystemMetric(DisplayDiagnosticsNative.SM_SAMEDISPLAYFORMAT) != 0));
@@ -316,7 +316,7 @@ internal static class DisplayDiagnosticsCollector
         if (gdi != nativeUnion || avaloniaUnion != nativeUnion || shareXBounds != nativeUnion)
         {
             findings.Add($"The desktop bounds disagree: GDI {Format(gdi)}, monitors {Format(nativeUnion)}, " +
-                $"Avalonia {Format(avaloniaUnion)}, ShareX {Format(shareXBounds)}.");
+                $"Avalonia {Format(avaloniaUnion)}, DSCapture {Format(shareXBounds)}.");
         }
 
         if (screens.Count != monitors.Count)
@@ -356,8 +356,8 @@ internal static class DisplayDiagnosticsCollector
 
                 if (mode.Width != native.Bounds.Width || mode.Height != native.Bounds.Height)
                 {
-                    findings.Add($"Monitor {monitor.Number} reports {native.Bounds.Width} x {native.Bounds.Height} to ShareX but runs at " +
-                        $"{mode.Width} x {mode.Height}, so ShareX is being given scaled (virtualised) coordinates.");
+                    findings.Add($"Monitor {monitor.Number} reports {native.Bounds.Width} x {native.Bounds.Height} to DSCapture but runs at " +
+                        $"{mode.Width} x {mode.Height}, so DSCapture is being given scaled (virtualised) coordinates.");
                 }
 
                 if (mode.Orientation != 0)
@@ -695,7 +695,7 @@ internal static class DisplayDiagnosticsCollector
                 if (dpiChanges.Suppressed > 0)
                 {
                     findings.Add($"Windows changed the DPI of the {entry.Source.ToLowerInvariant()} window {dpiChanges.Suppressed} time(s) " +
-                        $"while it was open ({dpiChanges.History}) and ShareX dropped the change, so Avalonia kept its original scale.");
+                        $"while it was open ({dpiChanges.History}) and DSCapture dropped the change, so Avalonia kept its original scale.");
                 }
             }
 

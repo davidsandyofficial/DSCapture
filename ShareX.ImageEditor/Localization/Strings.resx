@@ -43,7 +43,7 @@
     <value>Delete (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Delete all (Shift+Delete)</value>
+    <value>Delete all (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Effect strength</value>
@@ -373,10 +373,10 @@ Clipboard does not contain an image.</value>
     <value>Paste</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Pin image to screen (Ctrl+P)</value>
+    <value>Pin image to screen (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Print image... (Ctrl+Shift+P)</value>
+    <value>Print image... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Ratio</value>
@@ -1308,7 +1308,7 @@ Clipboard does not contain an image.</value>
     <value>Size: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Image Editor</value>
+    <value>DSCapture - Image Editor</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Background:</value>

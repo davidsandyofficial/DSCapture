@@ -1909,7 +1909,7 @@
     <value>맨 뒤로 보내기</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>ShareX로 보내기(캡처 후 작업)</value>
+    <value>DSCapture로 보내기(캡처 후 작업)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>글꼴 크기 설정</value>
@@ -1927,7 +1927,7 @@
     <value>모양 {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>ShareX로 공유</value>
+    <value>DSCapture로 공유</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>표시</value>
@@ -2047,7 +2047,7 @@
     <value>레이어 연결 해제</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>ShareX로 업로드</value>
+    <value>DSCapture로 업로드</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>세로</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px({2:0}ppi)   문서: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - 사진 편집기 - ShareX</value>
+    <value>{0} - 사진 편집기 - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>저장 안 함</value>
@@ -3385,7 +3385,7 @@
     <value>보기: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 사진 편집기</value>
+    <value>DSCapture - 사진 편집기</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>세분:</value>

@@ -59,7 +59,7 @@ namespace ShareX.UploadersLib.SharingServices
         {
             UploadResult result = new UploadResult { URL = url, IsURLExpected = false };
 
-            await new Pushbullet(Settings).PushLinkAsync(url, "ShareX: URL share", cancellationToken).ConfigureAwait(false);
+            await new Pushbullet(Settings).PushLinkAsync(url, "DSCapture: URL share", cancellationToken).ConfigureAwait(false);
 
             return result;
         }

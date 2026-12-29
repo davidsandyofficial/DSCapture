@@ -2024,7 +2024,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
             Item(Strings.MainWindow_MarkdownLinkedImage, AppIcons.Images, _uploadInfoManager.CopyMarkdownLinkedImage, statuses.Any(x => x.IsImageURL && x.IsThumbnailURLExist)),
             MainMenuEntry.Separator(),
             Item(Strings.MainWindow_FilePath, AppIcons.FilePath, _uploadInfoManager.CopyFilePath, statuses.Any(x => x.IsFilePathValid),
-                new KeyGesture(Key.C, KeyModifiers.Control | KeyModifiers.Shift)),
+                new KeyGesture(Key.B, KeyModifiers.Control)),
             Item(Strings.MainWindow_FileName, AppIcons.File, _uploadInfoManager.CopyFileName, statuses.Any(x => x.IsFilePathValid)),
             Item(Strings.MainWindow_FileNameWithExtension, AppIcons.Files, _uploadInfoManager.CopyFileNameWithExtension, statuses.Any(x => x.IsFilePathValid)),
             Item(Strings.MainWindow_Folder, AppIcons.Folder, _uploadInfoManager.CopyFolder, statuses.Any(x => x.IsFilePathValid))
@@ -2114,7 +2114,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         }
 
         if (MessageBox.Show(Strings.MainWindow_DeleteItemRemotelyConfirmation,
-            "ShareX - " + Strings.MainWindow_RemoteDeletion,
+            "DSCapture - " + Strings.MainWindow_RemoteDeletion,
             MessageBoxButtons.YesNo) != MessageBoxResult.Yes)
         {
             return;
@@ -2138,7 +2138,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
         TaskHelpers.ShowNotificationTip(
             isSuccess ? Strings.MainWindow_RemoteDeleteSucceeded : Strings.MainWindow_RemoteDeleteFailed,
-            "ShareX - " + Strings.MainWindow_RemoteDeletion);
+            "DSCapture - " + Strings.MainWindow_RemoteDeletion);
     }
 
     private void ClearTasks()
@@ -2254,6 +2254,10 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         else if (e.Key == Key.D && control) _uploadInfoManager.Download();
         else if (e.Key == Key.E && control) _uploadInfoManager.EditImage();
         else if (e.Key == Key.P && control) _uploadInfoManager.PinToScreen();
+        else if (e.Key == Key.B && control && !shift && !alt) _uploadInfoManager.CopyFilePath();
+        else if (e.Key == Key.X && alt && !control && !shift) _uploadInfoManager.OpenFolder();
+        else if (e.Key == Key.F9 && e.KeyModifiers == KeyModifiers.None) _ = TaskHelpers.ExecuteJob(HotkeyType.ScreenRecorder);
+        else if (e.Key == Key.F10 && e.KeyModifiers == KeyModifiers.None) TaskHelpers.PauseScreenRecording();
         else if (e.Key == Key.Delete && shift) DeleteSelectedFiles();
         else if (e.Key == Key.Delete) RemoveSelectedTasks();
         else return;
@@ -2571,7 +2575,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
             if (ApplicationState.Settings.FirstTimeMinimizeToTray)
             {
-                TaskHelpers.ShowNotificationTip(Strings.ShareXIsMinimizedToTheSystemTray, "ShareX", 8000);
+                TaskHelpers.ShowNotificationTip(Strings.ShareXIsMinimizedToTheSystemTray, "DSCapture", 8000);
                 ApplicationState.Settings.FirstTimeMinimizeToTray = false;
             }
 

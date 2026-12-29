@@ -43,7 +43,7 @@
     <value>Excluir (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Excluir tudo (Shift+Delete)</value>
+    <value>Excluir tudo (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Intensidade do efeito</value>
@@ -373,10 +373,10 @@ A área de transferência não contém uma imagem.</value>
     <value>Colar</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Fixar imagem na tela (Ctrl+P)</value>
+    <value>Fixar imagem na tela (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Imprimir imagem... (Ctrl+Shift+P)</value>
+    <value>Imprimir imagem... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Proporção</value>
@@ -1306,7 +1306,7 @@ A área de transferência não contém uma imagem.</value>
     <value>Tamanho: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor de imagens</value>
+    <value>DSCapture - Editor de imagens</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Fundo:</value>

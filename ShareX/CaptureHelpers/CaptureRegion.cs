@@ -41,6 +41,8 @@ namespace ShareX
         // background captures differed.
         private const int TransparentCaptureDelay = 300;
 
+        public CaptureRegionMode Mode { get; init; }
+
         protected override TaskMetadata Execute(TaskSettings taskSettings)
         {
             return null;
@@ -57,6 +59,7 @@ namespace ShareX
             screenshot.CaptureCursor = false;
 
             bool activeMonitorMode = taskSettings.CaptureSettings.RegionCaptureOptions.ActiveMonitorMode;
+            Rectangle lastRegion = Mode == CaptureRegionMode.PanLastRegion ? RegionCaptureIntegration.LastRegionRectangle : Rectangle.Empty;
             Rectangle screenBounds = activeMonitorMode
                 ? CaptureHelpers.GetActiveScreenBounds()
                 : CaptureHelpers.GetScreenBounds();
@@ -90,7 +93,11 @@ namespace ShareX
                 RegionCaptureOptions = taskSettings.CaptureSettingsReference.RegionCaptureOptions,
                 ImageEditorOptions = taskSettings.ToolsSettingsReference.ImageEditorOptions,
                 EnableAnnotations = !taskSettings.AdvancedSettings.RegionCaptureDisableAnnotation,
-                AllowMultipleRegions = true,
+                AllowMultipleRegions = Mode != CaptureRegionMode.PanLastRegion,
+                InitialShape = Mode == CaptureRegionMode.Freehand ? RegionShape.Freehand : RegionShape.Rectangle,
+                ForceMultiRegion = Mode == CaptureRegionMode.MultiRegion,
+                ForceWindowDetection = Mode == CaptureRegionMode.WindowOrControl,
+                InitialSelection = lastRegion,
                 CursorBitmap = cursorBitmap,
                 CursorPosition = cursorPosition
             };

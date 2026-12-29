@@ -365,7 +365,7 @@
     <value>標準色</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - カラーピッカー</value>
+    <value>DSCapture - カラーピッカー</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>黄 %</value>
@@ -431,7 +431,7 @@
     <value>インストール</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ShareX の更新とその他の必要なファイルをダウンロードします。</value>
+    <value>DSCapture の更新とその他の必要なファイルをダウンロードします。</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>ダウンロード</value>
@@ -443,12 +443,12 @@
     <value>無効なデジタル署名</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows は、ダウンロードしたインストーラーの有効なデジタル署名を確認できませんでした。ファイルが変更されているか、公式の ShareX インストーラーではない可能性があります。
+    <value>Windows は、ダウンロードしたインストーラーの有効なデジタル署名を確認できませんでした。ファイルが変更されているか、公式の DSCapture インストーラーではない可能性があります。
 
 それでも実行しますか？</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - ファイルダウンローダー</value>
+    <value>DSCapture - ファイルダウンローダー</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>固定サイズ</value>
@@ -505,7 +505,7 @@
     <value>バグレポートを送信</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - エラー</value>
+    <value>DSCapture - エラー</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>予期しないエラーが発生しました。</value>
@@ -551,6 +551,33 @@
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>パレット量子化 グレースケール 256色</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>タイトルバーと枠を除いてアクティブウィンドウをキャプチャ</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>指定サイズでアクティブウィンドウをキャプチャ</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>白黒を入れ替えてアクティブウィンドウをキャプチャ</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>フリーハンド領域をキャプチャ</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>白黒を入れ替えて画面全体をキャプチャ</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>複数の領域をキャプチャ</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>前回の領域を移動してキャプチャ</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>前回のキャプチャを繰り返す</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>ウィンドウまたはコントロールをキャプチャ</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>色相(H): {0:0.0}°, 彩度(S): {1:0.0}%, 明度(B): {2:0.0}%</value>
@@ -670,7 +697,7 @@
     <value>ドラッグ＆ドロップでアップロード</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>ShareXを終了</value>
+    <value>DSCaptureを終了</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>ファイルをアップロード</value>
@@ -751,7 +778,7 @@
     <value>画像の履歴ウィンドウを開く</value>
   </data>
   <data name="HotkeyType_OpenMainWindow" xml:space="preserve">
-    <value>ShareX ウィンドウを表示</value>
+    <value>DSCapture ウィンドウを表示</value>
   </data>
   <data name="HotkeyType_OpenScreenshotsFolder" xml:space="preserve">
     <value>画像保存フォルダーを開く</value>
@@ -898,7 +925,7 @@
     <value>画像を開く</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - 画像ビューアー</value>
+    <value>DSCapture - 画像ビューアー</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>大 (正方形) 160x160</value>
@@ -922,7 +949,7 @@
     <value>入力</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>キャンセル</value>
@@ -949,7 +976,7 @@
     <value>出力</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>自動検出</value>
@@ -1042,7 +1069,7 @@
     <value>プレビュー...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - 印刷オプション</value>
+    <value>DSCapture - 印刷オプション</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 日</value>
@@ -1390,7 +1417,7 @@
     <value>更新があります</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX の更新があります</value>
+    <value>DSCapture の更新があります</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>変更履歴を表示</value>

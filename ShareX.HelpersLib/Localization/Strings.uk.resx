@@ -365,7 +365,7 @@
     <value>Стандартні кольори</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX — Вибір кольору</value>
+    <value>DSCapture — Вибір кольору</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Жовтий %</value>
@@ -431,7 +431,7 @@
     <value>Встановити</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Завантажте оновлення ShareX та інші потрібні файли.</value>
+    <value>Завантажте оновлення DSCapture та інші потрібні файли.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Завантажити</value>
@@ -443,12 +443,12 @@
     <value>Недійсний цифровий підпис</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows не вдалося перевірити дійсний цифровий підпис завантаженого інсталятора. Можливо, файл було змінено або він не є офіційним інсталятором ShareX.
+    <value>Windows не вдалося перевірити дійсний цифровий підпис завантаженого інсталятора. Можливо, файл було змінено або він не є офіційним інсталятором DSCapture.
 
 Усе одно запустити його?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX — Завантажувач файлів</value>
+    <value>DSCapture — Завантажувач файлів</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Абсолютний розмір</value>
@@ -505,7 +505,7 @@
     <value>Надіслати звіт про помилку</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX — Помилка</value>
+    <value>DSCapture — Помилка</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Сталася неочікувана помилка.</value>
@@ -551,6 +551,33 @@
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>Palette quantizer 256 градацій сірого</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>Захопити активне вікно без заголовка та рамок</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>Захопити активне вікно у вибраному розмірі</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>Захопити активне вікно із заміною чорного та білого</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>Захопити довільну область</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>Захопити весь екран із заміною чорного та білого</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>Захопити кілька областей</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>Перемістити останню область і захопити</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>Повторити останнє захоплення</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>Захопити вікно або елемент керування</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>Відтінок: {0:0.0}°, Насиченість: {1:0.0}%, Яскравість: {2:0.0}%</value>
@@ -670,7 +697,7 @@
     <value>Вивантажити перетягуванням</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>Вийти з ShareX</value>
+    <value>Вийти з DSCapture</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Вивантажити файл</value>
@@ -898,7 +925,7 @@
     <value>Відкрити зображення</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX — Перегляд зображень</value>
+    <value>DSCapture — Перегляд зображень</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Великий квадрат</value>
@@ -922,7 +949,7 @@
     <value>Введення</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX — {0}</value>
+    <value>DSCapture — {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Скасувати</value>
@@ -949,7 +976,7 @@
     <value>Виведення</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX — {0}</value>
+    <value>DSCapture — {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Автоматичне визначення</value>
@@ -1042,7 +1069,7 @@
     <value>Попередній перегляд...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX — Параметри друку</value>
+    <value>DSCapture — Параметри друку</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 день</value>
@@ -1390,7 +1417,7 @@
     <value>Доступне оновлення</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Доступне оновлення ShareX</value>
+    <value>Доступне оновлення DSCapture</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Переглянути журнал змін</value>

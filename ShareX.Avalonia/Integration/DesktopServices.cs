@@ -51,7 +51,7 @@ public static class DesktopServices
         }
         if (_serviceWindow == null)
         {
-            _serviceWindow = new Window { ShowInTaskbar = false, Title = "ShareX" };
+            _serviceWindow = new Window { ShowInTaskbar = false, Title = "DSCapture" };
             if (Application.Current?.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
                 lifetime.Exit += (_, _) => { _serviceWindow?.Close(); _serviceWindow = null; };
         }

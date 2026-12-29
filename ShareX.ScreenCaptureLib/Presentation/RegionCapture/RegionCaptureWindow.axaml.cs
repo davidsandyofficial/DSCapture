@@ -131,6 +131,9 @@ public partial class RegionCaptureWindow : Window
     private bool _closing;
     private Exception? _startupException;
     private double _appliedPixelScaling;
+    // Space presses and releases the left mouse button at the pointer, so a region can be drawn with the keyboard.
+    private bool _keyboardHoldsLeftButton;
+    private bool _acceptPointKeyDown;
 
     public RegionCaptureWindow()
     {
@@ -151,6 +154,7 @@ public partial class RegionCaptureWindow : Window
         _request = request ?? throw new ArgumentNullException(nameof(request));
         _imageWidth = Math.Max(1, request.ScreenBounds.Width);
         _imageHeight = Math.Max(1, request.ScreenBounds.Height);
+        _regionShape = request.InitialShape;
         if (request.RegionCaptureOptions.ActiveMonitorMode)
         {
             Helpers.LockCursorToWindow(this);
@@ -190,6 +194,7 @@ public partial class RegionCaptureWindow : Window
 
         try
         {
+            ReleaseKeyboardLeftButton();
             _magnifierBitmap?.Dispose();
             _magnifierBitmap = null;
             _captureToolbar.LayoutUpdated -= OnCaptureToolbarLayoutUpdated;
@@ -277,10 +282,27 @@ public partial class RegionCaptureWindow : Window
             }
         }
 
+        // Space accepts a point. ShareX captures the whole screen with it, which Ctrl+Space does here.
         if (_regionToolActive && e.Key == Key.Space)
         {
             e.Handled = true;
-            Complete(new Rect(0, 0, _imageWidth, _imageHeight), includeWindowInfo: false);
+
+            if (e.KeyModifiers.HasFlag(KeyModifiers.Control))
+            {
+                Complete(new Rect(0, 0, _imageWidth, _imageHeight), includeWindowInfo: false);
+            }
+            else
+            {
+                AcceptPoint();
+            }
+
+            return;
+        }
+
+        if (_regionToolActive && e.Key == Key.Back && _freehandPoints is { Count: > 1 })
+        {
+            e.Handled = true;
+            RemoveLastFreehandPoint();
             return;
         }
 
@@ -293,11 +315,26 @@ public partial class RegionCaptureWindow : Window
 
         if (_regionToolActive && e.Key is Key.Left or Key.Right or Key.Up or Key.Down)
         {
+            if (e.KeyModifiers.HasFlag(KeyModifiers.Control))
+            {
+                MoveCursorToMonitorEdge(e.Key);
+                e.Handled = true;
+                return;
+            }
+
             int distance = e.KeyModifiers.HasFlag(KeyModifiers.Shift)
                 ? RegionCaptureOptions.MoveSpeedMaximum
                 : RegionCaptureOptions.MoveSpeedMinimum;
             int dx = e.Key == Key.Left ? -distance : e.Key == Key.Right ? distance : 0;
             int dy = e.Key == Key.Up ? -distance : e.Key == Key.Down ? distance : 0;
+
+            if (HasInitialSelection && _interaction == RegionInteraction.None && HasValidSelection())
+            {
+                MoveSelection(dx, dy, _regionOverlay.Selection);
+                e.Handled = true;
+                return;
+            }
+
             CaptureHelpers.SetCursorPosition(CaptureHelpers.GetCursorPosition().Add(dx, dy));
             e.Handled = true;
             return;
@@ -318,8 +355,94 @@ public partial class RegionCaptureWindow : Window
         }
     }
 
+    private bool HasInitialSelection => _request is { InitialSelection.IsEmpty: false };
+
+    /// <summary>Accepts the pointer position as the first corner of the region, or as the last one of a started region.</summary>
+    private void AcceptPoint()
+    {
+        // Ignore key repeat, and a region that is being drawn with the mouse.
+        if (_acceptPointKeyDown || (!_keyboardHoldsLeftButton && _interaction != RegionInteraction.None))
+        {
+            return;
+        }
+
+        _acceptPointKeyDown = true;
+
+        if (_keyboardHoldsLeftButton)
+        {
+            ReleaseKeyboardLeftButton();
+            return;
+        }
+
+        InputManager inputManager = new InputManager();
+        inputManager.AddMouseDown(GetPrimaryMouseButton());
+        _keyboardHoldsLeftButton = inputManager.SendInputs();
+    }
+
+    private void ReleaseKeyboardLeftButton()
+    {
+        if (_keyboardHoldsLeftButton)
+        {
+            _keyboardHoldsLeftButton = false;
+            InputManager inputManager = new InputManager();
+            inputManager.AddMouseUp(GetPrimaryMouseButton());
+            inputManager.SendInputs();
+        }
+    }
+
+    // Windows swaps injected buttons too when the primary button is set to right.
+    private static InputMouseButton GetPrimaryMouseButton() =>
+        NativeMethods.GetSystemMetrics(SystemMetric.SM_SWAPBUTTON) != 0 ? InputMouseButton.Right : InputMouseButton.Left;
+
+    private void RemoveLastFreehandPoint()
+    {
+        _freehandPoints!.RemoveAt(_freehandPoints.Count - 1);
+        _isFreehandStraightLine = false;
+        SetSelection(new CaptureRegion(RegionShape.Freehand, CaptureRegion.GetBounds(_freehandPoints), _freehandPoints), null);
+
+        // Otherwise the next pointer event adds the removed point again.
+        MovePointerTo(_freehandPoints[^1]);
+    }
+
+    private static void MoveCursorToMonitorEdge(Key key)
+    {
+        DrawingRectangle bounds = CaptureHelpers.GetActiveScreenBounds();
+        DrawingPoint position = CaptureHelpers.GetCursorPosition();
+        CaptureHelpers.SetCursorPosition(key switch
+        {
+            Key.Left => new DrawingPoint(bounds.Left, position.Y),
+            Key.Right => new DrawingPoint(bounds.Right - 1, position.Y),
+            Key.Up => new DrawingPoint(position.X, bounds.Top),
+            _ => new DrawingPoint(position.X, bounds.Bottom - 1)
+        });
+    }
+
+    /// <summary>Selects the requested region. A region that no longer fits is moved inside the screen.</summary>
+    private void SelectInitialRegion()
+    {
+        if (!HasInitialSelection)
+        {
+            return;
+        }
+
+        DrawingRectangle initial = _request!.InitialSelection;
+        double width = Math.Min(initial.Width, _imageWidth);
+        double height = Math.Min(initial.Height, _imageHeight);
+        SetSelection(CaptureRegion.FromRectangle(new Rect(
+            Math.Clamp(initial.X - _request.ScreenBounds.X, 0, _imageWidth - width),
+            Math.Clamp(initial.Y - _request.ScreenBounds.Y, 0, _imageHeight - height),
+            width,
+            height)), null);
+        SetRegionResizeNodesVisible(CanResizeSelection());
+    }
+
     protected override void OnKeyUp(KeyEventArgs e)
     {
+        if (e.Key == Key.Space)
+        {
+            _acceptPointKeyDown = false;
+        }
+
         base.OnKeyUp(e);
 
         if ((_interaction is RegionInteraction.Creating or RegionInteraction.PendingHover) &&
@@ -594,6 +717,7 @@ public partial class RegionCaptureWindow : Window
                 cursorPosition.X - _request.ScreenBounds.X,
                 cursorPosition.Y - _request.ScreenBounds.Y));
             UpdateToolbarPosition(new PixelPoint(cursorPosition.X, cursorPosition.Y));
+            SelectInitialRegion();
             UpdateHud(_lastPointerPoint);
 
             _ = LoadWindowRegionsAsync();
@@ -618,7 +742,7 @@ public partial class RegionCaptureWindow : Window
 
     private async Task LoadWindowRegionsAsync()
     {
-        if (_request == null || !_request.RegionCaptureOptions.DetectWindows)
+        if (_request == null || (!_request.RegionCaptureOptions.DetectWindows && !_request.ForceWindowDetection))
         {
             return;
         }
@@ -628,7 +752,7 @@ public partial class RegionCaptureWindow : Window
             IntPtr ignoredHandle = TryGetPlatformHandle()?.Handle ?? IntPtr.Zero;
             WindowsRectangleList windows = new WindowsRectangleList
             {
-                IncludeChildWindows = _request.RegionCaptureOptions.DetectControls,
+                IncludeChildWindows = _request.RegionCaptureOptions.DetectControls || _request.ForceWindowDetection,
                 Timeout = 5000
             };
 
@@ -735,7 +859,7 @@ public partial class RegionCaptureWindow : Window
             return;
         }
 
-        Point point = ClampPoint(e.GetPosition(_regionInputSurface));
+        Point point = LockAxes(ClampPoint(e.GetPosition(_regionInputSurface)));
         _lastPointerPoint = point;
         PointerPointProperties properties = e.GetCurrentPoint(_regionInputSurface).Properties;
 
@@ -857,7 +981,7 @@ public partial class RegionCaptureWindow : Window
             return;
         }
 
-        Point point = ClampPoint(e.GetPosition(_regionInputSurface));
+        Point point = LockAxes(ClampPoint(e.GetPosition(_regionInputSurface)));
         _lastPointerPoint = point;
 
         if (TryCancelRegionCreation(e, point))
@@ -887,7 +1011,8 @@ public partial class RegionCaptureWindow : Window
                 }
                 break;
             case RegionInteraction.Creating when _freehandPoints != null:
-                AddFreehandPoint(point, e.KeyModifiers.HasFlag(KeyModifiers.Shift));
+                // Shift only makes the arrow keys go further while the region is drawn with the keyboard.
+                AddFreehandPoint(point, e.KeyModifiers.HasFlag(KeyModifiers.Shift) && !_keyboardHoldsLeftButton);
                 break;
             case RegionInteraction.Creating:
                 UpdateSelectionDuringCreation(point, e.KeyModifiers);
@@ -910,7 +1035,7 @@ public partial class RegionCaptureWindow : Window
             return;
         }
 
-        Point point = ClampPoint(e.GetPosition(_regionInputSurface));
+        Point point = LockAxes(ClampPoint(e.GetPosition(_regionInputSurface)));
         _lastPointerPoint = point;
 
         if (TryCancelRegionCreation(e, point))
@@ -1015,7 +1140,7 @@ public partial class RegionCaptureWindow : Window
         return true;
     }
 
-    private bool IsMagnifierShown => _request?.RegionCaptureOptions.ShowMagnifier == true && !_magnifierHiddenByWheel;
+    private bool IsMagnifierShown => (_magnifierOverride ?? _request?.RegionCaptureOptions.ShowMagnifier) == true && !_magnifierHiddenByWheel;
 
     private void OnRegionPointerWheelChanged(object? sender, PointerWheelEventArgs e)
     {
@@ -1471,6 +1596,12 @@ public partial class RegionCaptureWindow : Window
         {
             _captureToolbarFollowsPointer = false;
         }
+
+        if (!e.Handled && _keyboardInputEnabled && !_closing && _request != null && _regionToolActive &&
+            _viewModel?.IsModalOpen != true && e.Source is not TextBox && TryHandleSelectionKey(e.Key, e.KeyModifiers))
+        {
+            e.Handled = true;
+        }
     }
 
     private void FollowPointerWithCaptureToolbar(PointerEventArgs e)
@@ -1568,6 +1699,12 @@ public partial class RegionCaptureWindow : Window
 
     private void OnCaptureHostPointerReleased(object? sender, PointerReleasedEventArgs e)
     {
+        // The mouse can also release the button that Space pressed.
+        if (e.GetCurrentPoint(this).Properties.PointerUpdateKind == PointerUpdateKind.LeftButtonReleased)
+        {
+            _keyboardHoldsLeftButton = false;
+        }
+
         if (_annotationMiddleButtonPressed &&
             e.GetCurrentPoint(this).Properties.PointerUpdateKind == PointerUpdateKind.MiddleButtonReleased)
         {
@@ -1782,7 +1919,13 @@ public partial class RegionCaptureWindow : Window
             return;
         }
 
-        bool controlHeld = modifiers.HasFlag(KeyModifiers.Control);
+        if (_keyboardHoldsLeftButton)
+        {
+            // Ctrl and Shift only change how far the arrow keys go while the region is drawn with the keyboard.
+            modifiers &= ~(KeyModifiers.Control | KeyModifiers.Shift);
+        }
+
+        bool controlHeld = modifiers.HasFlag(KeyModifiers.Control) || _isPanningSelection;
         if (!controlHeld)
         {
             _isMovingSelectionDuringCreation = false;
@@ -1835,6 +1978,7 @@ public partial class RegionCaptureWindow : Window
 
     private void ResetCreationModifiers()
     {
+        _isPanningSelection = false;
         _isMovingSelectionDuringCreation = false;
         _wasControlHeldDuringCreation = false;
     }
@@ -1905,6 +2049,14 @@ public partial class RegionCaptureWindow : Window
         DrawingPoint screenPosition = new(
             _request.ScreenBounds.X + imageX,
             _request.ScreenBounds.Y + imageY);
+
+        if (_colorDisplay != ColorDisplay.Setting)
+        {
+            string position = $"X: {screenPosition.X} Y: {screenPosition.Y}";
+            return _colorDisplay == ColorDisplay.Hidden
+                ? position
+                : GetPixelColorText(imageX, imageY) + Environment.NewLine + position;
+        }
 
         RegionCaptureOptions options = _request.RegionCaptureOptions;
         if (options.UseCustomInfoText)
@@ -2036,7 +2188,7 @@ public partial class RegionCaptureWindow : Window
 
     private void UpdateSelectionInfo()
     {
-        if (_request?.RegionCaptureOptions.ShowInfo != true)
+        if (_request == null || !IsSelectionInfoShown)
         {
             _selectionInfoPanel.IsVisible = false;
             return;
@@ -2461,9 +2613,10 @@ public partial class RegionCaptureWindow : Window
     // A freehand region can be moved but has no resize nodes.
     private bool CanResizeSelection() => HasValidSelection() && _regionOverlay.Selection.Shape != RegionShape.Freehand;
 
-    private bool IsMultiRegionMode => _request is { AllowMultipleRegions: true, RegionCaptureOptions.MultiRegionMode: true };
+    private bool IsMultiRegionMode => _request is { AllowMultipleRegions: true } request &&
+        (request.ForceMultiRegion || request.RegionCaptureOptions.MultiRegionMode);
 
-    private bool IsQuickCapture => _request?.RegionCaptureOptions.QuickCapture == true && !IsMultiRegionMode;
+    private bool IsQuickCapture => _request?.RegionCaptureOptions.QuickCapture == true && !IsMultiRegionMode && !HasInitialSelection;
 
     private bool HasAnyRegion() => HasValidSelection() || _regions.Count > 0;
 

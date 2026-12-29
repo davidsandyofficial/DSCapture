@@ -1909,7 +1909,7 @@
     <value>In den Hintergrund</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>An ShareX senden (Aufgaben nach der Aufnahme)</value>
+    <value>An DSCapture senden (Aufgaben nach der Aufnahme)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Schriftgrad festlegen</value>
@@ -1927,7 +1927,7 @@
     <value>Form {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Mit ShareX teilen</value>
+    <value>Mit DSCapture teilen</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Einblenden</value>
@@ -2047,7 +2047,7 @@
     <value>Ebenenverbindung lösen</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Mit ShareX hochladen</value>
+    <value>Mit DSCapture hochladen</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertikal</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoeditor - ShareX</value>
+    <value>{0} - Fotoeditor - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Nicht speichern</value>
@@ -3385,7 +3385,7 @@
     <value>Ansicht: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoeditor</value>
+    <value>DSCapture - Fotoeditor</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Unterteilungen:</value>

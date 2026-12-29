@@ -325,10 +325,10 @@
     <value>Paramètres</value>
   </data>
   <data name="HistoryWindows_ShareX_History" xml:space="preserve">
-    <value>ShareX - Historique</value>
+    <value>DSCapture - Historique</value>
   </data>
   <data name="HistoryWindows_ShareX_Image_History" xml:space="preserve">
-    <value>ShareX - Historique des images</value>
+    <value>DSCapture - Historique des images</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL raccourci</value>
@@ -576,7 +576,7 @@
     <value>Heure de la journée</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Statistiques</value>
+    <value>DSCapture - Statistiques</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Aujourd’hui</value>

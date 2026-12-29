@@ -314,7 +314,7 @@
     <value>Bronbestandenmap</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>De bronbestandenmap moet zich in de ShareX-map met afbeeldingseffecten bevinden.</value>
+    <value>De bronbestandenmap moet zich in de DSCapture-map met afbeeldingseffecten bevinden.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Bladeren...</value>
@@ -353,7 +353,7 @@
     <value>Map met effectbronnen selecteren</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Afbeeldingseffect verpakken</value>
+    <value>DSCapture - Afbeeldingseffect verpakken</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Pixelalpha = Pixelalpha + Optelling
@@ -1014,7 +1014,7 @@ De waarde moet tussen 1 en 100 liggen.</value>
     <value>Nee</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Bevestiging</value>
+    <value>DSCapture - Bevestiging</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Ja</value>
@@ -1095,7 +1095,7 @@ De waarde moet tussen 1 en 100 liggen.</value>
     <value>Afbeelding opslaan...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Afbeeldingseffecten</value>
+    <value>DSCapture - Afbeeldingseffecten</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

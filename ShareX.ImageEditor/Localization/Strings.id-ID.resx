@@ -43,7 +43,7 @@
     <value>Hapus (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Hapus semua (Shift+Delete)</value>
+    <value>Hapus semua (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Kekuatan efek</value>
@@ -373,10 +373,10 @@ Papan klip tidak berisi gambar.</value>
     <value>Tempel</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Sematkan gambar ke layar (Ctrl+P)</value>
+    <value>Sematkan gambar ke layar (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Cetak gambar... (Ctrl+Shift+P)</value>
+    <value>Cetak gambar... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Rasio</value>
@@ -1306,7 +1306,7 @@ Papan klip tidak berisi gambar.</value>
     <value>Ukuran: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor Gambar</value>
+    <value>DSCapture - Editor Gambar</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Latar belakang:</value>

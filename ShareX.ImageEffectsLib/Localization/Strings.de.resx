@@ -314,7 +314,7 @@
     <value>Ressourcenordner</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>Der Ressourcenordner muss sich im ShareX-Bildeffektordner befinden.</value>
+    <value>Der Ressourcenordner muss sich im DSCapture-Bildeffektordner befinden.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Durchsuchen...</value>
@@ -353,7 +353,7 @@
     <value>Ordner mit Effektressourcen auswählen</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Bildeffekt paketieren</value>
+    <value>DSCapture - Bildeffekt paketieren</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Pixel-Alpha = Pixel-Alpha + Addition
@@ -1014,7 +1014,7 @@ Der Wert muss zwischen 1 und 100 liegen.</value>
     <value>Nein</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX – Bestätigung</value>
+    <value>DSCapture – Bestätigung</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Ja</value>
@@ -1095,7 +1095,7 @@ Der Wert muss zwischen 1 und 100 liegen.</value>
     <value>Bild speichern...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Bildeffekte</value>
+    <value>DSCapture - Bildeffekte</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

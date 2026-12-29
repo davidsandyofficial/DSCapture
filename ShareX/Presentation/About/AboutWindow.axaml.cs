@@ -60,7 +60,7 @@ public partial class AboutWindow : Window
             [BrandText, ProductNameText, AboutDetailsPanel, CopyrightText]);
 
         ProductNameText.Text = ApplicationInfo.Title;
-        CopyrightText.Text = Strings.AboutWindow_Copyright;
+        CopyrightText.Text = $"{Strings.AboutWindow_BasedOnShareX}\r\n{Strings.AboutWindow_Copyright}\r\nDSCapture changes © 2026 David Sandy";
         SectionsControl.ItemsSource = CreateSections();
 
 #if STEAM
@@ -148,12 +148,17 @@ public partial class AboutWindow : Window
     {
         return
         [
-            new AboutSection(Strings.AboutWindow_Team,
+            new AboutSection(ApplicationInfo.Name,
+            [
+                Link("David Sandy Official", Links.ForkWebsite),
+                Link(Strings.AboutWindow_ProjectPage, Links.ForkGitHub)
+            ]),
+            new AboutSection($"ShareX - {Strings.AboutWindow_Team}",
             [
                 Link("Jaex", Links.Jaex),
                 Link("McoreD", Links.McoreD)
             ]),
-            new AboutSection(Strings.AboutWindow_Links,
+            new AboutSection($"ShareX - {Strings.AboutWindow_Links}",
             [
                 Link(Strings.AboutWindow_Website, Links.Website),
                 Link(Strings.AboutWindow_ProjectPage, Links.GitHub),

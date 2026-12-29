@@ -314,7 +314,7 @@
     <value>Folder aset</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>Folder aset harus berada di dalam folder efek gambar ShareX.</value>
+    <value>Folder aset harus berada di dalam folder efek gambar DSCapture.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Telusuri...</value>
@@ -353,7 +353,7 @@
     <value>Pilih folder aset efek</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Kemas efek gambar</value>
+    <value>DSCapture - Kemas efek gambar</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Alfa piksel = Alfa piksel + Penambahan
@@ -1014,7 +1014,7 @@ Nilai harus antara 1 dan 100.</value>
     <value>Tidak</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Konfirmasi</value>
+    <value>DSCapture - Konfirmasi</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Ya</value>
@@ -1095,7 +1095,7 @@ Nilai harus antara 1 dan 100.</value>
     <value>Simpan gambar...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Efek gambar</value>
+    <value>DSCapture - Efek gambar</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} md</value>

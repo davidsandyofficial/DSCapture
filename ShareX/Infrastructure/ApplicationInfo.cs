@@ -33,8 +33,8 @@ namespace ShareX;
 
 internal static class ApplicationInfo
 {
-    internal const string Name = "ShareX";
-    internal const string MutexName = "82E6AC09-0FEF-4390-AD9F-0DD3F5561EFC";
+    internal const string Name = "DSCapture";
+    internal const string MutexName = "F1B8C1D4-6C0E-4C6B-9C5A-2E7D3A94B5D7";
     internal static readonly string PipeName = $"{Environment.MachineName}-{Environment.UserName}-{Name}";
 
     internal const ShareXBuild Build =

@@ -98,7 +98,7 @@ namespace ShareX.ScreenCaptureLib
                         }
                     }
 
-                    using (WindowsNativeWindow window = new("ShareX - Transparent capture background", rect,
+                    using (WindowsNativeWindow window = new("DSCapture - Transparent capture background", rect,
                         WindowStyles.WS_EX_LAYERED | WindowStyles.WS_EX_TOOLWINDOW | WindowStyles.WS_EX_NOACTIVATE))
                     {
                         window.SetBackground(Color.White, rect);

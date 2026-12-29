@@ -38,7 +38,7 @@ namespace ShareX
         private static readonly string ApplicationPath = $"\"{Environment.ProcessPath}\"";
         private static readonly string FileIconPath = $"\"{FileHelpers.GetAbsolutePath("ShareX_File_Icon.ico")}\"";
 
-        private static readonly string ShellExtMenuName = "ShareX";
+        private static readonly string ShellExtMenuName = "DSCapture";
         private static readonly string ShellExtMenuFiles = $@"Software\Classes\*\shell\{ShellExtMenuName}";
         private static readonly string ShellExtMenuFilesCmd = $@"{ShellExtMenuFiles}\command";
         private static readonly string ShellExtMenuDirectory = $@"Software\Classes\Directory\shell\{ShellExtMenuName}";
@@ -47,14 +47,14 @@ namespace ShareX
         private static readonly string ShellExtIcon = $"{ApplicationPath},0";
         private static readonly string ShellExtPath = $"{ApplicationPath} \"%1\"";
 
-        private static readonly string ShellExtEditName = "ShareXImageEditor";
+        private static readonly string ShellExtEditName = "DSCaptureImageEditor";
         private static readonly string ShellExtEditImage = $@"Software\Classes\SystemFileAssociations\image\shell\{ShellExtEditName}";
         private static readonly string ShellExtEditImageCmd = $@"{ShellExtEditImage}\command";
         private static readonly string ShellExtEditDesc = Strings.IntegrationHelpers_EditWithShareX;
         private static readonly string ShellExtEditIcon = $"{ApplicationPath},0";
         private static readonly string ShellExtEditPath = $"{ApplicationPath} -ImageEditor \"%1\"";
 
-        private static readonly string ShellExtPhotoEditorName = "ShareXPhotoEditor";
+        private static readonly string ShellExtPhotoEditorName = "DSCapturePhotoEditor";
         private static readonly string ShellExtPhotoEditorImage = $@"Software\Classes\SystemFileAssociations\image\shell\{ShellExtPhotoEditorName}";
         private static readonly string ShellExtPhotoEditorImageCmd = $@"{ShellExtPhotoEditorImage}\command";
         private static readonly string ShellExtPhotoEditorDesc = Strings.IntegrationHelpers_EditWithShareXPhotoEditor;
@@ -62,7 +62,7 @@ namespace ShareX
         private static readonly string ShellExtPhotoEditorPath = $"{ApplicationPath} -PhotoEditor \"%1\"";
 
         private static readonly string ShellCustomUploaderExtensionPath = @"Software\Classes\.sxcu";
-        private static readonly string ShellCustomUploaderExtensionValue = "ShareX.sxcu";
+        private static readonly string ShellCustomUploaderExtensionValue = "DSCapture.sxcu";
         private static readonly string ShellCustomUploaderAssociatePath = $@"Software\Classes\{ShellCustomUploaderExtensionValue}";
         private static readonly string ShellCustomUploaderAssociateValue = "ShareX custom uploader";
         private static readonly string ShellCustomUploaderIconPath = $@"{ShellCustomUploaderAssociatePath}\DefaultIcon";
@@ -71,7 +71,7 @@ namespace ShareX
         private static readonly string ShellCustomUploaderCommandValue = $"{ApplicationPath} -CustomUploader \"%1\"";
 
         private static readonly string ShellImageEffectExtensionPath = @"Software\Classes\.sxie";
-        private static readonly string ShellImageEffectExtensionValue = "ShareX.sxie";
+        private static readonly string ShellImageEffectExtensionValue = "DSCapture.sxie";
         private static readonly string ShellImageEffectAssociatePath = $@"Software\Classes\{ShellImageEffectExtensionValue}";
         private static readonly string ShellImageEffectAssociateValue = "ShareX image effect";
         private static readonly string ShellImageEffectIconPath = $@"{ShellImageEffectAssociatePath}\DefaultIcon";
@@ -83,6 +83,21 @@ namespace ShareX
         private static readonly string FirefoxNativeMessagingHosts = @"SOFTWARE\Mozilla\NativeMessagingHosts\ShareX";
         private static readonly string ChromeHostManifestFilePath = FileHelpers.GetAbsolutePath("host-manifest-chrome.json");
         private static readonly string FirefoxHostManifestFilePath = FileHelpers.GetAbsolutePath("host-manifest-firefox.json");
+
+        private static bool CanRegisterExtension(string extensionPath, string ownValue)
+        {
+            try
+            {
+                string owner = RegistryHelpers.GetValueString(extensionPath);
+                return string.IsNullOrEmpty(owner) || owner.Equals(ownValue, StringComparison.OrdinalIgnoreCase);
+            }
+            catch (Exception e)
+            {
+                DebugHelper.WriteException(e);
+            }
+
+            return false;
+        }
 
         public static bool CheckShellContextMenuButton()
         {
@@ -225,6 +240,12 @@ namespace ShareX
             RegistryHelpers.RemoveRegistry(ShellExtPhotoEditorImage);
         }
 
+        /// <summary>False when another program, such as an installed ShareX, already handles this file type.</summary>
+        public static bool CanRegisterCustomUploaderExtension()
+        {
+            return CanRegisterExtension(ShellCustomUploaderExtensionPath, ShellCustomUploaderExtensionValue);
+        }
+
         public static bool CheckCustomUploaderExtension()
         {
             try
@@ -272,8 +293,19 @@ namespace ShareX
 
         private static void UnregisterCustomUploaderExtension()
         {
-            RegistryHelpers.RemoveRegistry(ShellCustomUploaderExtensionPath);
+            // The extension is shared with ShareX, so leave it alone when it belongs to another program.
+            if (RegistryHelpers.CheckStringValue(ShellCustomUploaderExtensionPath, null, ShellCustomUploaderExtensionValue))
+            {
+                RegistryHelpers.RemoveRegistry(ShellCustomUploaderExtensionPath);
+            }
+
             RegistryHelpers.RemoveRegistry(ShellCustomUploaderAssociatePath);
+        }
+
+        /// <summary>False when another program, such as an installed ShareX, already handles this file type.</summary>
+        public static bool CanRegisterImageEffectExtension()
+        {
+            return CanRegisterExtension(ShellImageEffectExtensionPath, ShellImageEffectExtensionValue);
         }
 
         public static bool CheckImageEffectExtension()
@@ -323,7 +355,12 @@ namespace ShareX
 
         private static void UnregisterImageEffectExtension()
         {
-            RegistryHelpers.RemoveRegistry(ShellImageEffectExtensionPath);
+            // The extension is shared with ShareX, so leave it alone when it belongs to another program.
+            if (RegistryHelpers.CheckStringValue(ShellImageEffectExtensionPath, null, ShellImageEffectExtensionValue))
+            {
+                RegistryHelpers.RemoveRegistry(ShellImageEffectExtensionPath);
+            }
+
             RegistryHelpers.RemoveRegistry(ShellImageEffectAssociatePath);
         }
 
@@ -417,12 +454,12 @@ namespace ShareX
 
         public static bool CheckSendToMenuButton()
         {
-            return ShortcutHelpers.CheckShortcut(Environment.SpecialFolder.SendTo, "ShareX", Environment.ProcessPath);
+            return ShortcutHelpers.CheckShortcut(Environment.SpecialFolder.SendTo, "DSCapture", Environment.ProcessPath);
         }
 
         public static bool CreateSendToMenuButton(bool create)
         {
-            return ShortcutHelpers.SetShortcut(create, Environment.SpecialFolder.SendTo, "ShareX", Environment.ProcessPath);
+            return ShortcutHelpers.SetShortcut(create, Environment.SpecialFolder.SendTo, "DSCapture", Environment.ProcessPath);
         }
 
         public static bool CheckSteamShowInApp()
@@ -453,7 +490,7 @@ namespace ShareX
             }
 
             MessageBox.Show(Strings.ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_,
-                "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
         public static void Uninstall()

@@ -55,6 +55,7 @@ public sealed class RegionSelectionOverlay : Control
     private bool _showHoverWithSelection;
     private bool _showCenterCrosshair;
     private bool _showCursorCrosshair;
+    private int _cursorLineWidth = 1;
     private Point _cursorPosition;
     private byte _dimAlpha = 51;
     private IBrush _dimBrush = new SolidColorBrush(Color.FromArgb(51, 0, 0, 0));
@@ -165,6 +166,20 @@ public sealed class RegionSelectionOverlay : Control
             if (_showCursorCrosshair != value)
             {
                 _showCursorCrosshair = value;
+                InvalidateVisual();
+            }
+        }
+    }
+
+    /// <summary>Width of the lines through the pointer.</summary>
+    public int CursorLineWidth
+    {
+        get => _cursorLineWidth;
+        set
+        {
+            if (_cursorLineWidth != value)
+            {
+                _cursorLineWidth = value;
                 InvalidateVisual();
             }
         }
@@ -408,7 +423,7 @@ public sealed class RegionSelectionOverlay : Control
             return;
         }
 
-        context.DrawLine(new Pen(AccentBrush, 1), start, end);
+        context.DrawLine(new Pen(AccentBrush, CursorLineWidth), start, end);
         context.DrawLine(_antDashPen, start, end);
     }
 

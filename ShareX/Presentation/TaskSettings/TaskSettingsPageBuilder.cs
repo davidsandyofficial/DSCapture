@@ -530,6 +530,7 @@ internal sealed class TaskSettingsPageBuilder
             EnabledCard(_captureOverride, Strings.TaskSettingsWindow_Selection,
                 quickCapture,
                 Check(Strings.TaskSettingsWindow_MultiRegionMode, multiRegion),
+                Check(Strings.TaskSettingsWindow_PreferSelectionKeys, () => options.PreferSelectionKeys, value => options.PreferSelectionKeys = value),
                 Check(Strings.TaskSettingsWindow_DetectWindowRegions, detectWindows), detectControls,
                 Check(Strings.TaskSettingsWindow_RestrictCaptureAndCursorToTheActiveMonitor, () => options.ActiveMonitorMode, value => options.ActiveMonitorMode = value),
                 Row(Strings.TaskSettingsWindow_BackgroundDimStrengthPercent, Number(() => options.BackgroundDimStrength, value => options.BackgroundDimStrength = (int)value, 0, 100)),
@@ -763,7 +764,7 @@ internal sealed class TaskSettingsPageBuilder
 
             capturePreview.Text = parser.Parse(upload.NameFormatPattern);
             parser.WindowText = _window.Title;
-            parser.ProcessName = "ShareX";
+            parser.ProcessName = "DSCapture";
             windowPreview.Text = parser.Parse(upload.NameFormatPatternActiveWindow);
         }
 

@@ -325,10 +325,10 @@
     <value>تنظیمات</value>
   </data>
   <data name="HistoryWindows_ShareX_History" xml:space="preserve">
-    <value>ShareX - تاریخچه</value>
+    <value>DSCapture - تاریخچه</value>
   </data>
   <data name="HistoryWindows_ShareX_Image_History" xml:space="preserve">
-    <value>ShareX - تاریخچه تصاویر</value>
+    <value>DSCapture - تاریخچه تصاویر</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL کوتاه‌شده</value>
@@ -576,7 +576,7 @@
     <value>ساعت روز</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - آمار</value>
+    <value>DSCapture - آمار</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>امروز</value>

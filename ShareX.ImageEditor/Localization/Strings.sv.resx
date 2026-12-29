@@ -43,7 +43,7 @@
     <value>Ta bort (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Ta bort alla (Skift+Delete)</value>
+    <value>Ta bort alla (Ctrl+Skift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Effektstyrka</value>
@@ -373,10 +373,10 @@ Urklipp innehåller ingen bild.</value>
     <value>Klistra in</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Fäst bild på skärmen (Ctrl+P)</value>
+    <value>Fäst bild på skärmen (Ctrl+Skift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Skriv ut bild... (Ctrl+Skift+P)</value>
+    <value>Skriv ut bild... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Proportion</value>
@@ -1306,7 +1306,7 @@ Urklipp innehåller ingen bild.</value>
     <value>Storlek: {0} × {1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Bildredigerare</value>
+    <value>DSCapture – Bildredigerare</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Bakgrund:</value>

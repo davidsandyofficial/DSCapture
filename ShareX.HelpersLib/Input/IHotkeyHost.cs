@@ -36,6 +36,7 @@ public interface IHotkeyHost : IDisposable
     event EventHandler<NativeWindowMessageEventArgs> NativeMessageReceived;
     IntPtr Handle { get; }
     bool IsDisposed { get; }
+    bool IsClosing { get; }
     int HotkeyRepeatLimit { get; set; }
     void RegisterHotkey(HotkeyInfo hotkeyInfo);
     bool UnregisterHotkey(HotkeyInfo hotkeyInfo);

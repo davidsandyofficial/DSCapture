@@ -43,7 +43,7 @@ public partial class FileExistWindow : Window
 
     public string FilePath { get; private set; }
 
-    public FileExistWindow() : this(Path.Combine(Path.GetTempPath(), "ShareX.png"))
+    public FileExistWindow() : this(Path.Combine(Path.GetTempPath(), "DSCapture.png"))
     {
     }
 

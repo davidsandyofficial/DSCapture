@@ -1909,7 +1909,7 @@
     <value>فرستادن به عقب</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>ارسال به ShareX (وظایف پس از ضبط)</value>
+    <value>ارسال به DSCapture (وظایف پس از ضبط)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>تنظیم اندازه قلم</value>
@@ -1927,7 +1927,7 @@
     <value>شکل {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>اشتراک‌گذاری با ShareX</value>
+    <value>اشتراک‌گذاری با DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>نمایش</value>
@@ -2047,7 +2047,7 @@
     <value>لغو پیوند لایه‌ها</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>آپلود با ShareX</value>
+    <value>آپلود با DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>عمودی</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   سند: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - ویرایشگر عکس - ShareX</value>
+    <value>{0} - ویرایشگر عکس - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>ذخیره نشود</value>
@@ -3385,7 +3385,7 @@
     <value>نما: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - ویرایشگر عکس</value>
+    <value>DSCapture - ویرایشگر عکس</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>زیرتقسیم‌ها:</value>

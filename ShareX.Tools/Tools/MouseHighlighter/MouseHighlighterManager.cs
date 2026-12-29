@@ -67,7 +67,7 @@ public static class MouseHighlighterManager
             {
                 ToolsDiagnostics.ReportWarning(nameof(MouseHighlighterManager), "Could not start mouse highlighting.", ex);
                 ShareX.AvaloniaUI.MessageBox.Show(Localization.Strings.MouseHighlighter_StartFailed + " " + ex.Message,
-                    "ShareX", ShareX.AvaloniaUI.MessageBoxButtons.OK, ShareX.AvaloniaUI.MessageBoxIcon.Error);
+                    "DSCapture", ShareX.AvaloniaUI.MessageBoxButtons.OK, ShareX.AvaloniaUI.MessageBoxIcon.Error);
             }
         });
     }
@@ -147,7 +147,7 @@ public static class MouseHighlighterManager
         _recordingSession = null;
         StateChanged?.Invoke();
         ShareX.AvaloniaUI.MessageBox.Show(Localization.Strings.MouseHighlighter_StartFailed + " " + exception.Message,
-            "ShareX", ShareX.AvaloniaUI.MessageBoxButtons.OK, ShareX.AvaloniaUI.MessageBoxIcon.Error);
+            "DSCapture", ShareX.AvaloniaUI.MessageBoxButtons.OK, ShareX.AvaloniaUI.MessageBoxIcon.Error);
     }
 
     private static void ApplyState()

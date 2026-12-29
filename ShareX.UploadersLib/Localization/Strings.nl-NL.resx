@@ -206,7 +206,7 @@
     <value>Niet-ondersteunde aanvraagindeling: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_ShareX_Destination_settings" xml:space="preserve">
-    <value>ShareX — Bestemmingsinstellingen</value>
+    <value>DSCapture — Bestemmingsinstellingen</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API-sleutel:</value>
@@ -863,7 +863,7 @@
     <value>Verzenden</value>
   </data>
   <data name="EmailWindow_ShareX_Send_email" xml:space="preserve">
-    <value>ShareX — E-mail verzenden</value>
+    <value>DSCapture — E-mail verzenden</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Onderwerp</value>
@@ -1079,7 +1079,7 @@
     <value>Annuleren</value>
   </data>
   <data name="OAuthListenerWindow_ShareX_Authorization" xml:space="preserve">
-    <value>ShareX — Autorisatie</value>
+    <value>DSCapture — Autorisatie</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Wachten totdat de autorisatie in uw browser is voltooid...</value>
@@ -1117,7 +1117,7 @@ Bericht: {2}</value>
     <value>De ownCloud-host is leeg.</value>
   </data>
   <data name="ParserSelectWindow_ShareX_Select" xml:space="preserve">
-    <value>ShareX — Selecteren</value>
+    <value>DSCapture — Selecteren</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@ Bericht: {2}</value>
     <value>Resultaat</value>
   </data>
   <data name="ResponseWindow_ShareX_Response" xml:space="preserve">
-    <value>ShareX — Antwoord</value>
+    <value>DSCapture — Antwoord</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>Verkorte URL</value>
@@ -1370,7 +1370,7 @@ Tekst: {2}</value>
     <value>Voer de tekst in die u wilt uploaden of plak deze.</value>
   </data>
   <data name="TextUploadWindow_ShareX_Text_upload" xml:space="preserve">
-    <value>ShareX — Tekst uploaden</value>
+    <value>DSCapture — Tekst uploaden</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Tekst uploaden</value>
@@ -1493,7 +1493,7 @@ Tekst: {2}</value>
     <value>OK</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_ShareX_YouTube_video_options" xml:space="preserve">
-    <value>ShareX — YouTube-video-opties</value>
+    <value>DSCapture — YouTube-video-opties</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Titel</value>

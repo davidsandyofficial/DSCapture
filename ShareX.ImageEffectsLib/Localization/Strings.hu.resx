@@ -314,7 +314,7 @@
     <value>Erőforrásmappa</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>Az erőforrásmappának a ShareX képeffektusmappáján belül kell lennie.</value>
+    <value>Az erőforrásmappának a DSCapture képeffektusmappáján belül kell lennie.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Tallózás...</value>
@@ -353,7 +353,7 @@
     <value>Effektuserőforrások mappájának kiválasztása</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Képeffektus csomagolása</value>
+    <value>DSCapture - Képeffektus csomagolása</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Képpont alfaértéke = Képpont alfaértéke + Hozzáadás
@@ -1014,7 +1014,7 @@ Az értéknek 1 és 100 között kell lennie.</value>
     <value>Nem</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX – Megerősítés</value>
+    <value>DSCapture – Megerősítés</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Igen</value>
@@ -1095,7 +1095,7 @@ Az értéknek 1 és 100 között kell lennie.</value>
     <value>Kép mentése...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Képeffektusok</value>
+    <value>DSCapture - Képeffektusok</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

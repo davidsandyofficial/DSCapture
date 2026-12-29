@@ -48,6 +48,8 @@ public sealed class WindowsHotkeyHost : IHotkeyHost
 
     public IntPtr Handle => GetWindow().Handle;
     public bool IsDisposed { get; private set; }
+    /// <summary>Whether hotkeys can no longer be registered. Windows can still lose focus after closing started.</summary>
+    public bool IsClosing => closing || IsDisposed;
     public int HotkeyRepeatLimit { get; set; } = 1000;
 
     public WindowsHotkeyHost()
@@ -64,7 +66,7 @@ public sealed class WindowsHotkeyHost : IHotkeyHost
         {
             // Keep a hidden top-level window so Explorer restart and Windows session
             // broadcasts reach the host. Message-only windows miss those broadcasts.
-            window = new WindowsNativeWindow("ShareX - Hotkey host", Rectangle.Empty,
+            window = new WindowsNativeWindow("DSCapture - Hotkey host", Rectangle.Empty,
                 WindowStyles.WS_EX_TOOLWINDOW | WindowStyles.WS_EX_NOACTIVATE);
             window.MessageReceived += OnNativeMessage;
         }

@@ -1909,7 +1909,7 @@
     <value>На задний план</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Отправить в ShareX (задачи после захвата)</value>
+    <value>Отправить в DSCapture (задачи после захвата)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Задать кегль</value>
@@ -1927,7 +1927,7 @@
     <value>Фигура {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Поделиться через ShareX</value>
+    <value>Поделиться через DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Показать</value>
@@ -2047,7 +2047,7 @@
     <value>Разъединить слои</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Загрузить с помощью ShareX</value>
+    <value>Загрузить с помощью DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Вертикальный</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} пикс. ({2:0} пикс./дюйм)   Док: {3:0.0} МБ</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Фоторедактор - ShareX</value>
+    <value>{0} - Фоторедактор - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Не сохранять</value>
@@ -3385,7 +3385,7 @@
     <value>Вид: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Фоторедактор</value>
+    <value>DSCapture - Фоторедактор</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Внутреннее деление:</value>

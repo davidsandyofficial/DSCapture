@@ -1365,7 +1365,12 @@ namespace ShareX.ImageEditor.Presentation.Views
             {
                 if (e.Key == Key.Delete)
                 {
-                    if (e.KeyModifiers.HasFlag(KeyModifiers.Shift))
+                    if (e.KeyModifiers == KeyModifiers.Shift)
+                    {
+                        vm.CutAnnotationCommand.Execute(null);
+                        e.Handled = true;
+                    }
+                    else if (e.KeyModifiers.HasFlag(KeyModifiers.Control | KeyModifiers.Shift))
                     {
                         if (vm.ClearAnnotationsCommand.CanExecute(null))
                         {
@@ -1399,9 +1404,9 @@ namespace ShareX.ImageEditor.Presentation.Views
                             break;
                         case Key.F: vm.FlattenImageCommand.Execute(null); e.Handled = true; break;
                         case Key.P:
-                            if (vm.PrintCommand.CanExecute(null))
+                            if (vm.PinToScreenCommand.CanExecute(null))
                             {
-                                vm.PrintCommand.Execute(null);
+                                vm.PinToScreenCommand.Execute(null);
                                 e.Handled = true;
                             }
                             break;
@@ -1437,13 +1442,27 @@ namespace ShareX.ImageEditor.Presentation.Views
                             break;
                         case Key.V: vm.PasteCommand.Execute(null); e.Handled = true; break;
                         case Key.D: DuplicateSelectedAnnotation(); e.Handled = true; break;
+                        case Key.Insert:
+                            if (vm.CopyCommand.CanExecute(null))
+                            {
+                                vm.CopyCommand.Execute(null);
+                                e.Handled = true;
+                            }
+                            break;
+                        // Region capture has no crop tool, so these are only for the image editor.
+                        case Key.R when !_isWorkspaceHostMode: vm.SelectToolCommand.Execute(EditorTool.Crop); e.Handled = true; break;
+                        case Key.T when !_isWorkspaceHostMode: vm.AutoCropImageCommand.Execute(null); e.Handled = true; break;
+                        case Key.NumPad2 when !_isWorkspaceHostMode: _ = PasteBesideImageAsync(InsertImagePlacement.CanvasExpandDown); e.Handled = true; break;
+                        case Key.NumPad4 when !_isWorkspaceHostMode: _ = PasteBesideImageAsync(InsertImagePlacement.CanvasExpandLeft); e.Handled = true; break;
+                        case Key.NumPad6 when !_isWorkspaceHostMode: _ = PasteBesideImageAsync(InsertImagePlacement.CanvasExpandRight); e.Handled = true; break;
+                        case Key.NumPad8 when !_isWorkspaceHostMode: _ = PasteBesideImageAsync(InsertImagePlacement.CanvasExpandUp); e.Handled = true; break;
                         case Key.S: vm.SaveCommand.Execute(null); e.Handled = true; break;
                         case Key.N: vm.NewImageCommand.Execute(null); e.Handled = true; break;
                         case Key.O: vm.OpenImageCommand.Execute(null); e.Handled = true; break;
                         case Key.P:
-                            if (vm.PinToScreenCommand.CanExecute(null))
+                            if (vm.PrintCommand.CanExecute(null))
                             {
-                                vm.PinToScreenCommand.Execute(null);
+                                vm.PrintCommand.Execute(null);
                                 e.Handled = true;
                             }
                             break;
@@ -1454,6 +1473,18 @@ namespace ShareX.ImageEditor.Presentation.Views
                                 e.Handled = true;
                             }
                             break;
+                    }
+                }
+                else if (e.KeyModifiers == KeyModifiers.Alt && e.Key == Key.Insert)
+                {
+                    if (vm.TrySelectToolForToolbarHotkey(e.Key, e.KeyModifiers))
+                    {
+                        e.Handled = true;
+                    }
+                    else if (CanReplaceImage(vm))
+                    {
+                        vm.RequestLoadFromClipboard();
+                        e.Handled = true;
                     }
                 }
                 else if (e.KeyModifiers == KeyModifiers.None || e.KeyModifiers == KeyModifiers.Shift)
@@ -1488,8 +1519,12 @@ namespace ShareX.ImageEditor.Presentation.Views
                         {
                             case Key.Home: _editorCore.BringToFront(); e.Handled = true; break;
                             case Key.End: _editorCore.SendToBack(); e.Handled = true; break;
+                            // Without a selected object these open the previous and next file.
+                            case Key.PageUp when _selectionController.SelectedShape == null: OpenNeighborFile(vm, -1); e.Handled = true; break;
+                            case Key.PageDown when _selectionController.SelectedShape == null: OpenNeighborFile(vm, 1); e.Handled = true; break;
                             case Key.PageUp: _editorCore.BringForward(); e.Handled = true; break;
                             case Key.PageDown: _editorCore.SendBackward(); e.Handled = true; break;
+                            case Key.Back when _selectionController.SelectedShape != null: vm.DeleteSelectedCommand.Execute(null); e.Handled = true; break;
 
                             case Key.Enter:
                                 if (TryConfirmCanvasResize() || _inputController.TryConfirmCrop())
@@ -2188,7 +2223,7 @@ namespace ShareX.ImageEditor.Presentation.Views
             {
                 using var httpClient = new HttpClient();
                 httpClient.Timeout = TimeSpan.FromSeconds(30);
-                httpClient.DefaultRequestHeaders.Add("User-Agent", "ShareX");
+                httpClient.DefaultRequestHeaders.Add("User-Agent", "DSCapture");
 
                 var response = await httpClient.GetAsync(url);
                 response.EnsureSuccessStatusCode();

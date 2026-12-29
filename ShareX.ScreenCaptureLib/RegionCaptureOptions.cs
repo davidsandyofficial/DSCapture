@@ -48,6 +48,8 @@ namespace ShareX.ScreenCaptureLib
         public bool DetectWindows = true;
         public bool DetectControls = true;
         public bool ActiveMonitorMode = false;
+        // The selection letter keys win over the toolbar's keys while a region is selected. Off, so existing keys keep working.
+        public bool PreferSelectionKeys = false;
         public int BackgroundDimStrength = 20;
         public bool DimAllExceptSelection = false;
         public List<ImageEditorToolbarItemOptions> ToolbarItems = new List<ImageEditorToolbarItemOptions>();

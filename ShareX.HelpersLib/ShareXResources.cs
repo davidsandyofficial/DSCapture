@@ -30,7 +30,7 @@ namespace ShareX.HelpersLib
 {
     public static class ShareXResources
     {
-        public static string Name { get; set; } = "ShareX";
+        public static string Name { get; set; } = "DSCapture";
 
         public static string UserAgent
         {

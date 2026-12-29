@@ -43,7 +43,7 @@
     <value>刪除 (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>全部刪除 (Shift+Delete)</value>
+    <value>全部刪除 (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>效果強度</value>
@@ -373,10 +373,10 @@
     <value>貼上</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>將影像釘選到螢幕 (Ctrl+P)</value>
+    <value>將影像釘選到螢幕 (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>列印影像... (Ctrl+Shift+P)</value>
+    <value>列印影像... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>比例</value>
@@ -1306,7 +1306,7 @@
     <value>大小：{0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - 影像編輯器</value>
+    <value>DSCapture - 影像編輯器</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>背景：</value>

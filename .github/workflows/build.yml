@@ -1,4 +1,4 @@
-name: Build ShareX
+name: Build DSCapture
 
 on:
   push:
@@ -25,23 +25,17 @@ jobs:
       fail-fast: false
       matrix:
         configuration:
+          # Steam and Microsoft Store builds are left out: their app identities belong to ShareX
           - Release
           - Debug
-          - Steam
-          - MicrosoftStore
-          - MicrosoftStoreDebug
         platform:
           - x64
           - ARM64
-        exclude:
-          # Steam configuration doesn't support ARM64
-          - configuration: Steam
-            platform: ARM64
 
     env:
       SOLUTION_FILE_PATH: ShareX.sln
       ASSEMBLY_INFO_PATH: Directory.build.props
-      FFMPEG_VERSION: "9.0"
+      FFMPEG_VERSION: "9.1"
 
     outputs:
       APP_VERSION: ${{ env.APP_VERSION }}
@@ -109,7 +103,7 @@ jobs:
 
       - name: Publish
         # Publishes into the build output so ReadyToRun precompiles the assemblies that get packaged and signed
-        if: matrix.configuration == 'Release' || matrix.configuration == 'Steam' || matrix.configuration == 'MicrosoftStore'
+        if: matrix.configuration == 'Release'
         run: dotnet publish --no-build --configuration "${{ matrix.configuration }}" -p:Platform="${{ matrix.platform }}" --self-contained true -o "ShareX\bin\${{ matrix.configuration }}\${{ env.RUNTIME_ID }}" "ShareX\ShareX.csproj"
 
       - name: Download FFmpeg
@@ -128,36 +122,34 @@ jobs:
           Copy-Item -LiteralPath $ffmpegPath.FullName -Destination $destinationPath -Force
 
       - name: Azure login
+        # Signing is skipped until the fork has its own certificate
         if: >-
-          (github.ref == 'refs/heads/develop' && matrix.configuration == 'Release') ||
-          (startsWith(github.ref, 'refs/tags/v') &&
-          (matrix.configuration == 'Release' || matrix.configuration == 'Steam' || matrix.configuration == 'MicrosoftStore'))
+          vars.SIGNING_ENDPOINT != '' && matrix.configuration == 'Release' &&
+          (github.ref == 'refs/heads/develop' || startsWith(github.ref, 'refs/tags/v'))
         uses: azure/login@v3
         with:
           client-id: ${{ secrets.AZURE_CLIENT_ID }}
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
-      - name: Sign ShareX binaries
+      - name: Sign DSCapture binaries
+        # Signing is skipped until the fork has its own certificate
         if: >-
-          (github.ref == 'refs/heads/develop' && matrix.configuration == 'Release') ||
-          (startsWith(github.ref, 'refs/tags/v') &&
-          (matrix.configuration == 'Release' || matrix.configuration == 'Steam' || matrix.configuration == 'MicrosoftStore'))
+          vars.SIGNING_ENDPOINT != '' && matrix.configuration == 'Release' &&
+          (github.ref == 'refs/heads/develop' || startsWith(github.ref, 'refs/tags/v'))
         uses: azure/artifact-signing-action@v2
         with:
           endpoint: ${{ vars.SIGNING_ENDPOINT }}
           signing-account-name: ${{ vars.SIGNING_ACCOUNT_NAME }}
           certificate-profile-name: ${{ vars.CERTIFICATE_PROFILE_NAME }}
           files-folder: ${{ github.workspace }}\ShareX\bin\${{ matrix.configuration }}\${{ env.RUNTIME_ID }}
-          files-folder-filter: ShareX*.exe,ShareX*.dll,ffmpeg.exe
+          files-folder-filter: DSCapture*.exe,DSCapture*.dll,ShareX*.exe,ShareX*.dll,ffmpeg.exe
           file-digest: SHA256
           timestamp-rfc3161: http://timestamp.acs.microsoft.com
           timestamp-digest: SHA256
 
       - name: Sign Avalonia binaries
-        if: >-
-          startsWith(github.ref, 'refs/tags/v') &&
-          (matrix.configuration == 'Release' || matrix.configuration == 'Steam' || matrix.configuration == 'MicrosoftStore')
+        if: vars.SIGNING_ENDPOINT != '' && startsWith(github.ref, 'refs/tags/v') && matrix.configuration == 'Release'
         uses: azure/artifact-signing-action@v2
         with:
           endpoint: ${{ vars.SIGNING_ENDPOINT }}
@@ -165,18 +157,6 @@ jobs:
           certificate-profile-name: ${{ vars.CERTIFICATE_PROFILE_NAME }}
           files-folder: ${{ github.workspace }}\ShareX\bin\${{ matrix.configuration }}\${{ env.RUNTIME_ID }}
           files-folder-filter: Avalonia*.dll
-          file-digest: SHA256
-          timestamp-rfc3161: http://timestamp.acs.microsoft.com
-          timestamp-digest: SHA256
-
-      - name: Sign Steam launcher
-        if: startsWith(github.ref, 'refs/tags/v') && matrix.configuration == 'Steam'
-        uses: azure/artifact-signing-action@v2
-        with:
-          endpoint: ${{ vars.SIGNING_ENDPOINT }}
-          signing-account-name: ${{ vars.SIGNING_ACCOUNT_NAME }}
-          certificate-profile-name: ${{ vars.CERTIFICATE_PROFILE_NAME }}
-          files: ${{ github.workspace }}\ShareX.Steam\bin\Steam\ShareX_Launcher.exe
           file-digest: SHA256
           timestamp-rfc3161: http://timestamp.acs.microsoft.com
           timestamp-digest: SHA256
@@ -194,14 +174,14 @@ jobs:
 
       - name: Sign setup
         if: >-
-          (github.ref == 'refs/heads/develop' || startsWith(github.ref, 'refs/tags/v')) &&
-          matrix.configuration == 'Release'
+          vars.SIGNING_ENDPOINT != '' && matrix.configuration == 'Release' &&
+          (github.ref == 'refs/heads/develop' || startsWith(github.ref, 'refs/tags/v'))
         uses: azure/artifact-signing-action@v2
         with:
           endpoint: ${{ vars.SIGNING_ENDPOINT }}
           signing-account-name: ${{ vars.SIGNING_ACCOUNT_NAME }}
           certificate-profile-name: ${{ vars.CERTIFICATE_PROFILE_NAME }}
-          files: ${{ github.workspace }}\Output\ShareX-${{ env.APP_VERSION }}-setup-${{ env.PLATFORM }}.exe
+          files: ${{ github.workspace }}\Output\DSCapture-${{ env.APP_VERSION }}-setup-${{ env.PLATFORM }}.exe
           file-digest: SHA256
           timestamp-rfc3161: http://timestamp.acs.microsoft.com
           timestamp-digest: SHA256
@@ -211,84 +191,42 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: Setup-x64
-          path: Output\ShareX-${{ env.APP_VERSION }}-setup-${{ env.PLATFORM }}.exe
+          path: Output\DSCapture-${{ env.APP_VERSION }}-setup-${{ env.PLATFORM }}.exe
 
       - name: Upload artifact (Setup-ARM64)
         if: matrix.configuration == 'Release' && matrix.platform == 'ARM64'
         uses: actions/upload-artifact@v7
         with:
           name: Setup-ARM64
-          path: Output\ShareX-${{ env.APP_VERSION }}-setup-${{ env.PLATFORM }}.exe
+          path: Output\DSCapture-${{ env.APP_VERSION }}-setup-${{ env.PLATFORM }}.exe
 
       - name: Upload artifact (Portable-x64)
         if: matrix.configuration == 'Release' && matrix.platform == 'x64'
         uses: actions/upload-artifact@v7
         with:
           name: Portable-x64
-          path: Output\ShareX-${{ env.APP_VERSION }}-portable-${{ env.PLATFORM }}.zip
+          path: Output\DSCapture-${{ env.APP_VERSION }}-portable-${{ env.PLATFORM }}.zip
 
       - name: Upload artifact (Portable-ARM64)
         if: matrix.configuration == 'Release' && matrix.platform == 'ARM64'
         uses: actions/upload-artifact@v7
         with:
           name: Portable-ARM64
-          path: Output\ShareX-${{ env.APP_VERSION }}-portable-${{ env.PLATFORM }}.zip
+          path: Output\DSCapture-${{ env.APP_VERSION }}-portable-${{ env.PLATFORM }}.zip
 
       - name: Upload artifact (Debug-x64)
         if: matrix.configuration == 'Debug' && matrix.platform == 'x64'
         uses: actions/upload-artifact@v7
         with:
           name: Debug-x64
-          path: Output\ShareX-${{ env.APP_VERSION }}-debug-${{ env.PLATFORM }}.zip
+          path: Output\DSCapture-${{ env.APP_VERSION }}-debug-${{ env.PLATFORM }}.zip
 
       - name: Upload artifact (Debug-ARM64)
         if: matrix.configuration == 'Debug' && matrix.platform == 'ARM64'
         uses: actions/upload-artifact@v7
         with:
           name: Debug-ARM64
-          path: Output\ShareX-${{ env.APP_VERSION }}-debug-${{ env.PLATFORM }}.zip
-
-      - name: Upload artifact (Steam-x64)
-        if: matrix.configuration == 'Steam' && matrix.platform == 'x64'
-        uses: actions/upload-artifact@v7
-        with:
-          name: Steam-x64
-          path: Output\ShareX-${{ env.APP_VERSION }}-Steam-${{ env.PLATFORM }}.zip
-
-      - name: Upload artifact (Steam-ARM64)
-        if: matrix.configuration == 'Steam' && matrix.platform == 'ARM64'
-        uses: actions/upload-artifact@v7
-        with:
-          name: Steam-ARM64
-          path: Output\ShareX-${{ env.APP_VERSION }}-Steam-${{ env.PLATFORM }}.zip
-
-      - name: Upload artifact (MicrosoftStore-x64)
-        if: matrix.configuration == 'MicrosoftStore' && matrix.platform == 'x64'
-        uses: actions/upload-artifact@v7
-        with:
-          name: MicrosoftStore-x64
-          path: Output\ShareX-${{ env.APP_VERSION }}-MicrosoftStore-${{ env.PLATFORM }}.appx
-
-      - name: Upload artifact (MicrosoftStore-ARM64)
-        if: matrix.configuration == 'MicrosoftStore' && matrix.platform == 'ARM64'
-        uses: actions/upload-artifact@v7
-        with:
-          name: MicrosoftStore-ARM64
-          path: Output\ShareX-${{ env.APP_VERSION }}-MicrosoftStore-${{ env.PLATFORM }}.appx
-
-      - name: Upload artifact (MicrosoftStoreDebug-x64)
-        if: matrix.configuration == 'MicrosoftStoreDebug' && matrix.platform == 'x64'
-        uses: actions/upload-artifact@v7
-        with:
-          name: MicrosoftStoreDebug-x64
-          path: Output\ShareX-${{ env.APP_VERSION }}-MicrosoftStore-debug-${{ env.PLATFORM }}.appx
-
-      - name: Upload artifact (MicrosoftStoreDebug-ARM64)
-        if: matrix.configuration == 'MicrosoftStoreDebug' && matrix.platform == 'ARM64'
-        uses: actions/upload-artifact@v7
-        with:
-          name: MicrosoftStoreDebug-ARM64
-          path: Output\ShareX-${{ env.APP_VERSION }}-MicrosoftStore-debug-${{ env.PLATFORM }}.appx
+          path: Output\DSCapture-${{ env.APP_VERSION }}-debug-${{ env.PLATFORM }}.zip
 
   release:
     name: Release
@@ -345,48 +283,6 @@ jobs:
           name: Debug-ARM64
           path: Output
 
-      - name: Download artifact (Steam-x64)
-        if: github.ref == 'refs/heads/develop'
-        uses: actions/download-artifact@v8
-        with:
-          name: Steam-x64
-          path: Output
-
-      # - name: Download artifact (Steam-ARM64)
-      #   if: github.ref == 'refs/heads/develop'
-      #   uses: actions/download-artifact@v8
-      #   with:
-      #     name: Steam-ARM64
-      #     path: Output
-
-      - name: Download artifact (MicrosoftStore-x64)
-        if: github.ref == 'refs/heads/develop'
-        uses: actions/download-artifact@v8
-        with:
-          name: MicrosoftStore-x64
-          path: Output
-
-      - name: Download artifact (MicrosoftStore-ARM64)
-        if: github.ref == 'refs/heads/develop'
-        uses: actions/download-artifact@v8
-        with:
-          name: MicrosoftStore-ARM64
-          path: Output
-
-      - name: Download artifact (MicrosoftStoreDebug-x64)
-        if: github.ref == 'refs/heads/develop'
-        uses: actions/download-artifact@v8
-        with:
-          name: MicrosoftStoreDebug-x64
-          path: Output
-
-      - name: Download artifact (MicrosoftStoreDebug-ARM64)
-        if: github.ref == 'refs/heads/develop'
-        uses: actions/download-artifact@v8
-        with:
-          name: MicrosoftStoreDebug-ARM64
-          path: Output
-
       - name: Create release body file
         run: |
           $checksums = Get-ChildItem -Path "Output\" -Recurse -File
@@ -396,7 +292,7 @@ jobs:
           $output = "| File | SHA256 |`r`n| --- | --- |`r`n$($checksums.Trim())"
           echo $output >> $env:GITHUB_STEP_SUMMARY
           if ($env:GITHUB_REF.StartsWith("refs/tags/v")) {
-            $output = "**Changelog:** https://getsharex.com/changelog#$env:GITHUB_REF_NAME`r`n`r`n$output"
+            $output = "Free screen capture for Windows by [David Sandy Official](https://davidsandyofficial.com/app/). Based on [ShareX](https://github.com/ShareX/ShareX).`r`n`r`n$output"
           }
           echo $output
           Set-Content -Path "${{ env.RELEASE_BODY_PATH }}" -Value "$output" -NoNewline
@@ -410,23 +306,17 @@ jobs:
           repository: ${{ env.REPO_DEV_BUILDS }}
           token: ${{ env.CUSTOM_GITHUB_TOKEN }}
           tag_name: v${{ env.APP_VERSION }}
-          name: ShareX ${{ env.APP_VERSION }} Dev
+          name: DSCapture ${{ env.APP_VERSION }} Dev
           body_path: ${{ env.RELEASE_BODY_PATH }}
           draft: false
           prerelease: false
           files: |
-            Output/ShareX-${{ env.APP_VERSION }}-setup-x64.exe
-            # Output/ShareX-${{ env.APP_VERSION }}-setup-arm64.exe
-            Output/ShareX-${{ env.APP_VERSION }}-portable-x64.zip
-            # Output/ShareX-${{ env.APP_VERSION }}-portable-arm64.zip
-            Output/ShareX-${{ env.APP_VERSION }}-debug-x64.zip
-            Output/ShareX-${{ env.APP_VERSION }}-debug-arm64.zip
-            Output/ShareX-${{ env.APP_VERSION }}-Steam-x64.zip
-            # Output/ShareX-${{ env.APP_VERSION }}-Steam-arm64.zip
-            Output/ShareX-${{ env.APP_VERSION }}-MicrosoftStore-x64.appx
-            Output/ShareX-${{ env.APP_VERSION }}-MicrosoftStore-arm64.appx
-            Output/ShareX-${{ env.APP_VERSION }}-MicrosoftStore-debug-x64.appx
-            Output/ShareX-${{ env.APP_VERSION }}-MicrosoftStore-debug-arm64.appx
+            Output/DSCapture-${{ env.APP_VERSION }}-setup-x64.exe
+            # Output/DSCapture-${{ env.APP_VERSION }}-setup-arm64.exe
+            Output/DSCapture-${{ env.APP_VERSION }}-portable-x64.zip
+            # Output/DSCapture-${{ env.APP_VERSION }}-portable-arm64.zip
+            Output/DSCapture-${{ env.APP_VERSION }}-debug-x64.zip
+            Output/DSCapture-${{ env.APP_VERSION }}-debug-arm64.zip
 
       - name: Release (Stable)
         if: startsWith(github.ref, 'refs/tags/v')
@@ -435,12 +325,12 @@ jobs:
           repository: ${{ github.repository }}
           token: ${{ github.token }}
           tag_name: ${{ github.ref_name }}
-          name: ShareX ${{ env.APP_VERSION }}
+          name: DSCapture ${{ env.APP_VERSION }}
           body_path: ${{ env.RELEASE_BODY_PATH }}
           draft: true
-          prerelease: true
+          prerelease: false
           files: |
-            Output/ShareX-${{ env.APP_VERSION }}-setup-x64.exe
-            # Output/ShareX-${{ env.APP_VERSION }}-setup-arm64.exe
-            Output/ShareX-${{ env.APP_VERSION }}-portable-x64.zip
-            # Output/ShareX-${{ env.APP_VERSION }}-portable-arm64.zip
+            Output/DSCapture-${{ env.APP_VERSION }}-setup-x64.exe
+            # Output/DSCapture-${{ env.APP_VERSION }}-setup-arm64.exe
+            Output/DSCapture-${{ env.APP_VERSION }}-portable-x64.zip
+            # Output/DSCapture-${{ env.APP_VERSION }}-portable-arm64.zip

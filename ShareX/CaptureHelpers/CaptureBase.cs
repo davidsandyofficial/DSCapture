@@ -35,6 +35,22 @@ namespace ShareX
         public bool AllowAutoHideForm { get; set; } = true;
         public bool AllowAnnotation { get; set; } = true;
 
+        private static CaptureBase lastCapture;
+
+        /// <summary>
+        /// Returns the capture that repeats the last successful one. A region capture repeats the same region without
+        /// asking for it again. Without an earlier capture it starts a region capture.
+        /// </summary>
+        public static CaptureBase GetRepeatCapture()
+        {
+            return lastCapture switch
+            {
+                null => new CaptureRegion(),
+                CaptureRegion or CaptureRegionTransparent => new CaptureLastRegion(),
+                _ => lastCapture
+            };
+        }
+
         public void Capture(bool autoHideForm)
         {
             Capture(null, autoHideForm);
@@ -139,6 +155,8 @@ namespace ShareX
         {
             if (metadata != null && metadata.Image != null)
             {
+                lastCapture = this;
+
                 TaskHelpers.PlayNotificationSoundAsync(NotificationSound.Capture, taskSettings);
 
                 if (taskSettings.AfterCaptureJob.HasFlag(AfterCaptureTasks.AnnotateImage) && !AllowAnnotation)

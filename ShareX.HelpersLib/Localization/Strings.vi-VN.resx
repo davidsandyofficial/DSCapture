@@ -365,7 +365,7 @@
     <value>Màu tiêu chuẩn</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Bộ chọn màu</value>
+    <value>DSCapture - Bộ chọn màu</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Vàng %</value>
@@ -431,7 +431,7 @@
     <value>Cài đặt</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Tải xuống bản cập nhật ShareX và các tệp bắt buộc khác.</value>
+    <value>Tải xuống bản cập nhật DSCapture và các tệp bắt buộc khác.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Tải xuống</value>
@@ -443,12 +443,12 @@
     <value>Chữ ký số không hợp lệ</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows không thể xác minh chữ ký số hợp lệ cho trình cài đặt đã tải xuống. Tệp có thể đã bị sửa đổi hoặc có thể không phải là trình cài đặt ShareX chính thức.
+    <value>Windows không thể xác minh chữ ký số hợp lệ cho trình cài đặt đã tải xuống. Tệp có thể đã bị sửa đổi hoặc có thể không phải là trình cài đặt DSCapture chính thức.
 
 Bạn vẫn muốn chạy tệp này chứ?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Trình tải tệp</value>
+    <value>DSCapture - Trình tải tệp</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Kích thước tuyệt đối</value>
@@ -505,7 +505,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Gửi báo cáo lỗi</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Lỗi</value>
+    <value>DSCapture - Lỗi</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Đã xảy ra lỗi không mong muốn.</value>
@@ -551,6 +551,33 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>Bộ lượng tử bảng màu thang độ xám 256 màu (grayscale 8 bit)</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>Chụp cửa sổ hiện hoạt không có thanh tiêu đề và viền</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>Chụp cửa sổ hiện hoạt theo kích thước đã chọn</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>Chụp cửa sổ hiện hoạt với màu đen và trắng hoán đổi</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>Chụp vùng vẽ tự do</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>Chụp toàn màn hình với màu đen và trắng hoán đổi</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>Chụp nhiều vùng</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>Di chuyển vùng cuối cùng và chụp</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>Lặp lại lần chụp cuối</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>Chụp cửa sổ hoặc điều khiển</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>Hue: {0:0.0}°, Tương phản: {1:0.0}%, Độ sáng: {2:0.0}%</value>
@@ -670,7 +697,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Kéo và thả để tải lên</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>Thoát ShareX</value>
+    <value>Thoát DSCapture</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Tải lên tệp tin</value>
@@ -898,7 +925,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Mở ảnh</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Trình xem ảnh</value>
+    <value>DSCapture - Trình xem ảnh</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Hình vuông lớn</value>
@@ -922,7 +949,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Đầu vào</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Hủy bỏ</value>
@@ -949,7 +976,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Đầu ra</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Tự động phát hiện</value>
@@ -1042,7 +1069,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Xem trước...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Tùy chọn in</value>
+    <value>DSCapture - Tùy chọn in</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 ngày</value>
@@ -1390,7 +1417,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Bản cập nhật khả dụng</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Bản cập nhật ShareX khả dụng</value>
+    <value>Bản cập nhật DSCapture khả dụng</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Xem nhật ký thay đổi</value>

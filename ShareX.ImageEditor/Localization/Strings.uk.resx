@@ -43,7 +43,7 @@
     <value>Видалити (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Видалити все (Shift+Delete)</value>
+    <value>Видалити все (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Інтенсивність ефекту</value>
@@ -373,10 +373,10 @@
     <value>Вставити</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Закріпити зображення на екрані (Ctrl+P)</value>
+    <value>Закріпити зображення на екрані (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Друк зображення... (Ctrl+Shift+P)</value>
+    <value>Друк зображення... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Співвідношення</value>
@@ -1306,7 +1306,7 @@
     <value>Розмір: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX — Редактор зображень</value>
+    <value>DSCapture — Редактор зображень</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Тло:</value>

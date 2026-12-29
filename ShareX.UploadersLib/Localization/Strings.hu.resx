@@ -206,7 +206,7 @@
     <value>Nem támogatott kérésformátum: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_ShareX_Destination_settings" xml:space="preserve">
-    <value>ShareX – Célhelybeállítások</value>
+    <value>DSCapture – Célhelybeállítások</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API-kulcs:</value>
@@ -863,7 +863,7 @@
     <value>Küldés</value>
   </data>
   <data name="EmailWindow_ShareX_Send_email" xml:space="preserve">
-    <value>ShareX – E-mail küldése</value>
+    <value>DSCapture – E-mail küldése</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Tárgy</value>
@@ -1079,7 +1079,7 @@
     <value>Mégse</value>
   </data>
   <data name="OAuthListenerWindow_ShareX_Authorization" xml:space="preserve">
-    <value>ShareX – Engedélyezés</value>
+    <value>DSCapture – Engedélyezés</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Várakozás az engedélyezés befejezésére a böngészőben...</value>
@@ -1117,7 +1117,7 @@
     <value>Az ownCloud gazdagépe üres.</value>
   </data>
   <data name="ParserSelectWindow_ShareX_Select" xml:space="preserve">
-    <value>ShareX – Kiválasztás</value>
+    <value>DSCapture – Kiválasztás</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>Eredmény</value>
   </data>
   <data name="ResponseWindow_ShareX_Response" xml:space="preserve">
-    <value>ShareX – Válasz</value>
+    <value>DSCapture – Válasz</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>Rövidített URL</value>
@@ -1370,7 +1370,7 @@ Szöveg: {2}</value>
     <value>Írja be vagy illessze be a feltöltendő szöveget.</value>
   </data>
   <data name="TextUploadWindow_ShareX_Text_upload" xml:space="preserve">
-    <value>ShareX – Szövegfeltöltés</value>
+    <value>DSCapture – Szövegfeltöltés</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Szövegfeltöltés</value>
@@ -1493,7 +1493,7 @@ Szöveg: {2}</value>
     <value>OK</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_ShareX_YouTube_video_options" xml:space="preserve">
-    <value>ShareX – YouTube-videó beállításai</value>
+    <value>DSCapture – YouTube-videó beállításai</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Cím</value>

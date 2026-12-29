@@ -81,7 +81,7 @@ internal static class ApplicationCommandLine
 
             MainWindowIntegration.Activate();
         }
-        else if (MainWindowIntegration.IsVisible)
+        else if (MainWindowIntegration.IsVisible && !CaptureCommandLine.IsCapture(args))
         {
             MainWindowIntegration.Activate();
         }

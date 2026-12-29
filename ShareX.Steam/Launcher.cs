@@ -34,12 +34,12 @@ namespace ShareX.Steam
     public static class Launcher
     {
         private static string ContentFolderPath = Helpers.GetAbsolutePath("ShareX");
-        private static string ContentExecutablePath = Path.Combine(ContentFolderPath, "ShareX.exe");
+        private static string ContentExecutablePath = Path.Combine(ContentFolderPath, "DSCapture.exe");
         private static string ContentSteamFilePath = Path.Combine(ContentFolderPath, "Steam");
         private static string UpdatingTempFilePath = Path.Combine(ContentFolderPath, "Updating");
 
         private static string UpdateFolderPath = Helpers.GetAbsolutePath("Updates");
-        private static string UpdateExecutablePath = Path.Combine(UpdateFolderPath, "ShareX.exe");
+        private static string UpdateExecutablePath = Path.Combine(UpdateFolderPath, "DSCapture.exe");
 
         private static bool IsFirstTimeRunning, IsStartupRun, ShowInApp, IsSteamInit;
         private static Stopwatch SteamInitStopwatch;
@@ -129,7 +129,7 @@ namespace ShareX.Steam
         private static bool IsShareXRunning()
         {
             // Check ShareX mutex.
-            return Helpers.IsRunning("82E6AC09-0FEF-4390-AD9F-0DD3F5561EFC");
+            return Helpers.IsRunning("F1B8C1D4-6C0E-4C6B-9C5A-2E7D3A94B5D7");
         }
 
         private static bool IsUpdateRequired()

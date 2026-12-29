@@ -957,7 +957,7 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
     {
         bool confirmed = InvokeOnMainThread(() => MessageBox.Show(
             Strings.ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings,
-            "ShareX - " + Strings.Confirmation,
+            "DSCapture - " + Strings.Confirmation,
             MessageBoxButtons.YesNo,
             MessageBoxIcon.Exclamation) == MessageBoxResult.Yes);
 

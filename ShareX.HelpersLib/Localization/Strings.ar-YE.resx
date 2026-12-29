@@ -365,7 +365,7 @@
     <value>الألوان القياسية</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - منتقي الألوان</value>
+    <value>DSCapture - منتقي الألوان</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>أصفر %</value>
@@ -431,7 +431,7 @@
     <value>تثبت</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>تنزيل تحديثات ShareX والملفات الأخرى المطلوبة.</value>
+    <value>تنزيل تحديثات DSCapture والملفات الأخرى المطلوبة.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>تنزيل</value>
@@ -443,12 +443,12 @@
     <value>توقيع رقمي غير صالح</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>تعذر على Windows التحقق من وجود توقيع رقمي صالح لبرنامج التثبيت الذي تم تنزيله. ربما تم تعديل الملف أو ربما لا يكون برنامج تثبيت رسميًا لـ ShareX.
+    <value>تعذر على Windows التحقق من وجود توقيع رقمي صالح لبرنامج التثبيت الذي تم تنزيله. ربما تم تعديل الملف أو ربما لا يكون برنامج تثبيت رسميًا لـ DSCapture.
 
 هل ما زلت تريد تشغيله؟</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - تنزيل الملفات</value>
+    <value>DSCapture - تنزيل الملفات</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>حجم فعلي</value>
@@ -505,7 +505,7 @@
     <value>إرسال تقرير خطأ</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - خطأ</value>
+    <value>DSCapture - خطأ</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>حدث خطأ غير متوقع.</value>
@@ -551,6 +551,33 @@
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>تدرج رمادي بـ 256 درجة</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>التقاط النافذة النشطة بدون شريط العنوان والحدود</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>التقاط النافذة النشطة بحجم محدد</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>التقاط النافذة النشطة مع تبديل الأسود والأبيض</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>التقاط منطقة حرة</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>التقاط الشاشة بأكملها مع تبديل الأسود والأبيض</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>التقاط مناطق متعددة</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>تحريك المنطقة الأخيرة والتقاطها</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>تكرار آخر التقاط</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>التقاط نافذة أو عنصر تحكم</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>اللون: {0:0.0}°, التشبع: {1:0.0}%, السطوع: {2:0.0}%</value>
@@ -898,7 +925,7 @@
     <value>فتح صورة</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - عارض الصور</value>
+    <value>DSCapture - عارض الصور</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>مربع كبير</value>
@@ -922,7 +949,7 @@
     <value>إدخال</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>إلغاء</value>
@@ -949,7 +976,7 @@
     <value>إخراج</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>اكتشاف تلقائي</value>
@@ -1042,7 +1069,7 @@
     <value>معاينة...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - خيارات الطباعة</value>
+    <value>DSCapture - خيارات الطباعة</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>يوم واحد</value>
@@ -1390,7 +1417,7 @@
     <value>التحديثات متاحة</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>يتوفر تحديث ShareX</value>
+    <value>يتوفر تحديث DSCapture</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>عرض سجل التغييرات</value>

@@ -365,7 +365,7 @@
     <value>Standardní barvy</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX – Výběr barvy</value>
+    <value>DSCapture – Výběr barvy</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Žlutá %</value>
@@ -431,7 +431,7 @@
     <value>Nainstalovat</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Stahování aktualizací ShareX a dalších potřebných souborů.</value>
+    <value>Stahování aktualizací DSCapture a dalších potřebných souborů.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Stáhnout</value>
@@ -443,12 +443,12 @@
     <value>Neplatný digitální podpis</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Systému Windows se nepodařilo ověřit platný digitální podpis staženého instalačního programu. Soubor mohl být změněn nebo se nemusí jednat o oficiální instalační program ShareX.
+    <value>Systému Windows se nepodařilo ověřit platný digitální podpis staženého instalačního programu. Soubor mohl být změněn nebo se nemusí jednat o oficiální instalační program DSCapture.
 
 Chcete jej přesto spustit?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX – Stahování souborů</value>
+    <value>DSCapture – Stahování souborů</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Absolutní velikost</value>
@@ -505,7 +505,7 @@ Chcete jej přesto spustit?</value>
     <value>Odeslat hlášení o chybě</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX – Chyba</value>
+    <value>DSCapture – Chyba</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Došlo k neočekávané chybě.</value>
@@ -551,6 +551,33 @@ Chcete jej přesto spustit?</value>
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>Kvantizátor palety ve stupních šedi, 256 barev</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>Zachytit aktivní okno bez záhlaví a okrajů</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>Zachytit aktivní okno ve zvolené velikosti</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>Zachytit aktivní okno s prohozenou černou a bílou</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>Zachytit oblast kreslenou od ruky</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>Zachytit celou obrazovku s prohozenou černou a bílou</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>Zachytit více oblastí</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>Posunout poslední oblast a zachytit</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>Opakovat poslední zachycení</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>Zachytit okno nebo ovládací prvek</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>Odstín: {0:0.0}°, sytost: {1:0.0} %, jas: {2:0.0} %</value>
@@ -670,7 +697,7 @@ Chcete jej přesto spustit?</value>
     <value>Nahrání přetažením</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>Ukončit ShareX</value>
+    <value>Ukončit DSCapture</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Nahrát soubor</value>
@@ -898,7 +925,7 @@ Chcete jej přesto spustit?</value>
     <value>Otevřít obrázek</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX – Prohlížeč obrázků</value>
+    <value>DSCapture – Prohlížeč obrázků</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Velký čtverec</value>
@@ -922,7 +949,7 @@ Chcete jej přesto spustit?</value>
     <value>Vstup</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -949,7 +976,7 @@ Chcete jej přesto spustit?</value>
     <value>Výstup</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Automaticky zjistit</value>
@@ -1042,7 +1069,7 @@ Chcete jej přesto spustit?</value>
     <value>Náhled...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX – Možnosti tisku</value>
+    <value>DSCapture – Možnosti tisku</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 den</value>
@@ -1390,7 +1417,7 @@ Chcete jej přesto spustit?</value>
     <value>Je dostupná aktualizace</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Je dostupná aktualizace ShareX</value>
+    <value>Je dostupná aktualizace DSCapture</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Zobrazit seznam změn</value>

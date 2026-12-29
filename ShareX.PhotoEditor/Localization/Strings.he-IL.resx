@@ -1909,7 +1909,7 @@
     <value>שלח לרקע</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>שלח ל-ShareX (משימות לאחר לכידה)</value>
+    <value>שלח ל-DSCapture (משימות לאחר לכידה)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>הגדר גודל גופן</value>
@@ -1927,7 +1927,7 @@
     <value>צורה {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>שתף עם ShareX</value>
+    <value>שתף עם DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>הצג</value>
@@ -2047,7 +2047,7 @@
     <value>נתק שכבות</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>העלה עם ShareX</value>
+    <value>העלה עם DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>אנכי</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   מסמך: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - עורך תמונות - ShareX</value>
+    <value>{0} - עורך תמונות - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>אל תשמור</value>
@@ -3385,7 +3385,7 @@
     <value>תצוגה: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - עורך תמונות</value>
+    <value>DSCapture - עורך תמונות</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>חלוקות משנה:</value>

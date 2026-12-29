@@ -365,7 +365,7 @@
     <value>Standart renkler</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Renk seçici</value>
+    <value>DSCapture - Renk seçici</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Sarı %</value>
@@ -431,7 +431,7 @@
     <value>Yükle</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ShareX güncellemelerini ve gereken diğer dosyaları indirin.</value>
+    <value>DSCapture güncellemelerini ve gereken diğer dosyaları indirin.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>İndir</value>
@@ -443,12 +443,12 @@
     <value>Geçersiz dijital imza</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows, indirilen yükleyicide geçerli bir dijital imza olduğunu doğrulayamadı. Dosya değiştirilmiş veya resmi bir ShareX yükleyicisi olmayabilir.
+    <value>Windows, indirilen yükleyicide geçerli bir dijital imza olduğunu doğrulayamadı. Dosya değiştirilmiş veya resmi bir DSCapture yükleyicisi olmayabilir.
 
 Yine de çalıştırmak istiyor musunuz?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Dosya indirici</value>
+    <value>DSCapture - Dosya indirici</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Mutlak boyut</value>
@@ -505,7 +505,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Hata raporu gönder</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Hata</value>
+    <value>DSCapture - Hata</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Beklenmeyen bir hata oluştu.</value>
@@ -551,6 +551,33 @@ Yine de çalıştırmak istiyor musunuz?</value>
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>256 gri tonlarda renk</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>Etkin pencereyi başlık çubuğu ve kenarlıklar olmadan yakala</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>Etkin pencereyi seçilen boyutta yakala</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>Etkin pencereyi siyah ve beyazı değiştirerek yakala</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>Serbest çizim bölgesini yakala</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>Tüm ekranı siyah ve beyazı değiştirerek yakala</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>Birden çok bölge yakala</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>Son bölgeyi taşı ve yakala</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>Son yakalamayı tekrarla</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>Pencere veya denetim yakala</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>Renk tonu: {0:0.0}°, Doygunluk: {1:0.0}%, Parlaklık: {2:0.0}%</value>
@@ -670,7 +697,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Sürükle bırak ile yükle</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>ShareX kapat</value>
+    <value>DSCapture kapat</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Dosya yükle</value>
@@ -898,7 +925,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Görüntü aç</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Görüntüleyici</value>
+    <value>DSCapture - Görüntüleyici</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Büyük kare</value>
@@ -922,7 +949,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Girdi</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>İptal</value>
@@ -949,7 +976,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Çıktı</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Otomatik olarak tespit et</value>
@@ -1042,7 +1069,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Önizleme...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Yazdırma seçenekleri</value>
+    <value>DSCapture - Yazdırma seçenekleri</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 Gün</value>
@@ -1390,7 +1417,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Güncelleştirme mevcut</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX güncelleştirmesi mevcut</value>
+    <value>DSCapture güncelleştirmesi mevcut</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Değişiklik günlüğünü görüntüle</value>

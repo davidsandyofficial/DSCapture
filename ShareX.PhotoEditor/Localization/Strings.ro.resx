@@ -1909,7 +1909,7 @@
     <value>Trimiteți în spate</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Trimiteți la ShareX (sarcini după captură)</value>
+    <value>Trimiteți la DSCapture (sarcini după captură)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Setați dimensiunea fontului</value>
@@ -1927,7 +1927,7 @@
     <value>Forma {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Partajați cu ShareX</value>
+    <value>Partajați cu DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Afișare</value>
@@ -2047,7 +2047,7 @@
     <value>Dezlegați straturile</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Încărcați cu ShareX</value>
+    <value>Încărcați cu DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertical</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Doc: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor foto - ShareX</value>
+    <value>{0} - Editor foto - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Nu salvați</value>
@@ -3385,7 +3385,7 @@
     <value>Vizualizare: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor foto</value>
+    <value>DSCapture - Editor foto</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Subdiviziuni:</value>

@@ -1909,7 +1909,7 @@
     <value>सबसे पीछे भेजें</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>ShareX को भेजें (कैप्चर के बाद के कार्य)</value>
+    <value>DSCapture को भेजें (कैप्चर के बाद के कार्य)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>फ़ॉन्ट आकार सेट करें</value>
@@ -1927,7 +1927,7 @@
     <value>आकृति {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>ShareX से साझा करें</value>
+    <value>DSCapture से साझा करें</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>दिखाएँ</value>
@@ -2047,7 +2047,7 @@
     <value>लेयर अनलिंक करें</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>ShareX से अपलोड करें</value>
+    <value>DSCapture से अपलोड करें</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>लंबवत</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   दस्तावेज़: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - फ़ोटो एडिटर - ShareX</value>
+    <value>{0} - फ़ोटो एडिटर - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>न सहेजें</value>
@@ -3385,7 +3385,7 @@
     <value>दृश्य: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - फ़ोटो एडिटर</value>
+    <value>DSCapture - फ़ोटो एडिटर</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>उपविभाजन:</value>

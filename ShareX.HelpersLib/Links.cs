@@ -40,7 +40,12 @@ namespace ShareX.HelpersLib
         public const string DocsScrollingScreenshot = Docs + "/scrolling-screenshot";
 
         public const string GitHub = "https://github.com/ShareX/ShareX";
-        public const string GitHubIssues = GitHub + "/issues?q=is%3Aissue";
+        // DSCapture is a fork: updates and bug reports go to its own repository, never to the ShareX project.
+        public const string ForkWebsite = "https://davidsandyofficial.com/";
+        public const string ForkOwner = "davidsandyofficial";
+        public const string ForkRepository = "DSCapture";
+        public const string ForkGitHub = "https://github.com/" + ForkOwner + "/" + ForkRepository;
+        public const string GitHubIssues = ForkGitHub + "/issues?q=is%3Aissue";
         public const string Jaex = "https://github.com/Jaex";
         public const string McoreD = "https://github.com/McoreD";
         public const string Discord = "https://discord.gg/ShareX";

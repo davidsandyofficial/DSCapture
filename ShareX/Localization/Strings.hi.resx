@@ -58,6 +58,9 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="AboutWindow_BasedOnShareX" xml:space="preserve">
+    <value>ShareX पर आधारित</value>
+  </data>
   <data name="AboutWindow_Changelog" xml:space="preserve">
     <value>परिवर्तन सूची</value>
   </data>
@@ -77,7 +80,7 @@
     <value>Microsoft Store बिल्ड</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>ShareX का नया संस्करण उपलब्ध है</value>
+    <value>DSCapture का नया संस्करण उपलब्ध है</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>गोपनीयता नीति</value>
@@ -92,10 +95,10 @@
     <value>टीम</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - परिचय</value>
+    <value>DSCapture - परिचय</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX अद्यतन है।</value>
+    <value>DSCapture अद्यतन है।</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>अपडेट जाँच विफल।</value>
@@ -128,7 +131,7 @@
     <value>विभाजक</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - क्रिया टूलबार संपादित करें</value>
+    <value>DSCapture - क्रिया टूलबार संपादित करें</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>बंद करें</value>
@@ -143,7 +146,7 @@
     <value>स्थिति लॉक करें</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>ShareX आरंभ में खोलें</value>
+    <value>DSCapture आरंभ में खोलें</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>हमेशा ऊपर रखें</value>
@@ -152,7 +155,7 @@
     <value>स्थानांतरित करने के लिए खींचें; मेनू के लिए दायाँ-क्लिक करें</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - क्रिया टूलबार</value>
+    <value>DSCapture - क्रिया टूलबार</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>अपलोड के बाद</value>
@@ -230,7 +233,7 @@
     <value>कैप्चर की गई सामग्री की समीक्षा करें और आगे क्या हो चुनें।</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - चित्र लेने के बाद</value>
+    <value>DSCapture - चित्र लेने के बाद</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>क्लिपबोर्ड प्रारूप</value>
@@ -272,13 +275,13 @@
     <value>लिंक खोलें</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - अपलोड के बाद</value>
+    <value>DSCapture - अपलोड के बाद</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>अपलोड पूरा हुआ</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings" xml:space="preserve">
-    <value>क्या आप ShareX सेटिंग रीसेट करना चाहते हैं?</value>
+    <value>क्या आप DSCapture सेटिंग रीसेट करना चाहते हैं?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>आपके संगठन ने स्टार्टअप अक्षम किया है</value>
@@ -290,7 +293,7 @@
     <value>आपके संगठन ने स्टार्टअप सक्षम किया है</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Windows आरंभ होने पर ShareX चलाएँ</value>
+    <value>Windows आरंभ होने पर DSCapture चलाएँ</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_" xml:space="preserve">
     <value>सेटिंग प्रभावी करने के लिए ShareX को Steam से फिर खोलना होगा।</value>
@@ -395,7 +398,7 @@
     <value>स्क्रीनशॉट फ़ोल्डर पथ चुनें</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseShareXPersonalFolderPath" xml:space="preserve">
-    <value>ShareX व्यक्तिगत फ़ोल्डर पथ चुनें</value>
+    <value>DSCapture व्यक्तिगत फ़ोल्डर पथ चुनें</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Chrome एक्सटेंशन</value>
@@ -494,7 +497,7 @@
     <value>निर्यात और आयात</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportShareXBackup" xml:space="preserve">
-    <value>ShareX बैकअप निर्यात करें</value>
+    <value>DSCapture बैकअप निर्यात करें</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>बैकअप निर्यात हो रहा है...</value>
@@ -551,7 +554,7 @@
     <value>आयात करें...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportShareXBackup" xml:space="preserve">
-    <value>ShareX बैकअप आयात करें</value>
+    <value>DSCapture बैकअप आयात करें</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>बैकअप आयात हो रहा है...</value>
@@ -662,7 +665,7 @@
     <value>अभी पुनः आरंभ करें</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartShareXToApplyThisChange" xml:space="preserve">
-    <value>यह परिवर्तन लागू करने के लिए ShareX पुनः आरंभ करें।</value>
+    <value>यह परिवर्तन लागू करने के लिए DSCapture पुनः आरंभ करें।</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>चर सम्मिलित करने के लिए दायाँ-क्लिक करें।</value>
@@ -695,10 +698,10 @@
     <value>सेटिंग रीसेट की गईं।</value>
   </data>
   <data name="ApplicationSettingsWindow_ShareXBackup" xml:space="preserve">
-    <value>ShareX बैकअप</value>
+    <value>DSCapture बैकअप</value>
   </data>
   <data name="ApplicationSettingsWindow_ShareXPersonalFolder" xml:space="preserve">
-    <value>ShareX व्यक्तिगत फ़ोल्डर</value>
+    <value>DSCapture व्यक्तिगत फ़ोल्डर</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>क्लिपबोर्ड सामग्री दर्शक दिखाएँ</value>
@@ -707,10 +710,10 @@
     <value>कॉलम दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Windows Explorer संदर्भ मेनू में "ShareX छवि संपादक में संपादित करें" बटन दिखाएँ</value>
+    <value>Windows Explorer संदर्भ मेनू में "DSCapture छवि संपादक में संपादित करें" बटन दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Windows Explorer संदर्भ मेनू में "ShareX फ़ोटो संपादक में संपादित करें" बटन दिखाएँ</value>
+    <value>Windows Explorer संदर्भ मेनू में "DSCapture फ़ोटो संपादक में संपादित करें" बटन दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>फ़ाइलें हटाने से पहले पुष्टि माँगें</value>
@@ -737,7 +740,7 @@
     <value>ट्रे मेनू में हाल के कार्य दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowShareXInSendToMenu" xml:space="preserve">
-    <value>"यहाँ भेजें" मेनू में ShareX दिखाएँ</value>
+    <value>"यहाँ भेजें" मेनू में DSCapture दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>शीर्षक दिखाएँ</value>
@@ -746,7 +749,7 @@
     <value>ट्रे आइकन दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Windows Explorer संदर्भ मेनू में "ShareX से अपलोड करें" बटन दिखाएँ</value>
+    <value>Windows Explorer संदर्भ मेनू में "DSCapture से अपलोड करें" बटन दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>एक साथ अपलोड सीमा:</value>
@@ -860,7 +863,7 @@
     <value>मशीन-विशिष्ट अपलोडर कॉन्फ़िगरेशन उपयोग करें</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteShareXIcon" xml:space="preserve">
-    <value>सफ़ेद ShareX आइकन उपयोग करें</value>
+    <value>सफ़ेद DSCapture आइकन उपयोग करें</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>उपयोगकर्ता नाम:</value>
@@ -869,7 +872,7 @@
     <value>ShareX खुला होने पर Steam में "In-App" दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - अनुप्रयोग सेटिंग</value>
+    <value>DSCapture - अनुप्रयोग सेटिंग</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +920,7 @@
     <value>रोकें</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - स्वचालित कैप्चर</value>
+    <value>DSCapture - स्वचालित कैप्चर</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>कार्य पूरे होने तक प्रतीक्षा करें</value>
@@ -944,13 +947,16 @@
     <value>कोई पूर्वावलोकन उपलब्ध नहीं</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - अपलोड से पहले</value>
+    <value>DSCapture - अपलोड से पहले</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>अपलोड करें</value>
   </data>
   <data name="BeforeUploadWindow_UploadPrompt" xml:space="preserve">
     <value>{0} को {1} पर अपलोड किया जाने वाला है। आप कोई अन्य गंतव्य चुन सकते हैं।</value>
+  </data>
+  <data name="CaptureActiveWindowCustomSize_Title" xml:space="preserve">
+    <value>विंडो का आकार पिक्सेल में (चौड़ाई x ऊँचाई)</value>
   </data>
   <data name="ClipboardDoesNotContainAnImage" xml:space="preserve">
     <value>क्लिपबोर्ड में कोई छवि नहीं है।</value>
@@ -1034,7 +1040,7 @@
     <value>बंद करें</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - पुष्टि</value>
+    <value>DSCapture - पुष्टि</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>अनुकूलित अपलोडर बनाएँ या .sxcu फ़ाइल आयात करें।</value>
@@ -1229,7 +1235,7 @@
     <value>पाठ या URL इनपुट</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>ShareX पाठ अपलोड परीक्षण</value>
+    <value>DSCapture पाठ अपलोड परीक्षण</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>पाठ अपलोडर</value>
@@ -1238,7 +1244,7 @@
     <value>थंबनेल URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - अनुकूलित अपलोडर सेटिंग</value>
+    <value>DSCapture - अनुकूलित अपलोडर सेटिंग</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>URL साझाकरण सेवा</value>
@@ -1298,7 +1304,7 @@
     <value>आरंभ पथ:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - डीबग लॉग</value>
+    <value>DSCapture - डीबग लॉग</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>अपलोड करें</value>
@@ -1346,13 +1352,13 @@
     <value>टेक्स्ट फ़ाइल</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - डिस्प्ले निदान</value>
+    <value>DSCapture - डिस्प्ले निदान</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>यहाँ छोड़ें</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - खींचकर छोड़ने वाला अपलोड</value>
+    <value>DSCapture - खींचकर छोड़ने वाला अपलोड</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>त्रुटि</value>
@@ -1364,7 +1370,7 @@
     <value>FFmpeg मौजूद नहीं है</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>ShareX के साथ आने वाला FFmpeg केवल 64-बिट ऑपरेटिंग सिस्टम का समर्थन करता है।</value>
+    <value>DSCapture के साथ आने वाला FFmpeg केवल 64-बिट ऑपरेटिंग सिस्टम का समर्थन करता है।</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpeg त्रुटि</value>
@@ -1385,7 +1391,7 @@
     <value>इस नाम की फ़ाइल पहले से मौजूद है</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>नया फ़ाइल नाम चुनें या चुनें कि ShareX कैसे जारी रखे।</value>
+    <value>नया फ़ाइल नाम चुनें या चुनें कि DSCapture कैसे जारी रखे।</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>नया फ़ाइल नाम</value>
@@ -1394,7 +1400,7 @@
     <value>अधिलेखित करें</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - फ़ाइल कैसे सहेजी जाए?</value>
+    <value>DSCapture - फ़ाइल कैसे सहेजी जाए?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>नया नाम उपयोग करें</value>
@@ -1410,7 +1416,7 @@
 
 {1}
 
-कृपया कोई अन्य हॉटकी चुनें या टकराव वाले अनुप्रयोग को बंद करके ShareX फिर खोलें।</value>
+कृपया कोई अन्य हॉटकी चुनें या टकराव वाले अनुप्रयोग को बंद करके DSCapture फिर खोलें।</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>हॉटकी</value>
@@ -1470,7 +1476,7 @@
     <value>रीसेट करें</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>सभी हॉटकी और उनकी अनुकूलित कार्य सेटिंग ShareX डिफ़ॉल्ट से बदल दी जाएँगी।</value>
+    <value>सभी हॉटकी और उनकी अनुकूलित कार्य सेटिंग DSCapture डिफ़ॉल्ट से बदल दी जाएँगी।</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>हॉटकी रीसेट करें?</value>
@@ -1485,7 +1491,7 @@
     <value>इस कार्य में अनुकूलित सेटिंग हैं</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - हॉटकी सेटिंग</value>
+    <value>DSCapture - हॉटकी सेटिंग</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>आप इसे कभी भी ऐप्लिकेशन सेटिंग्स में बदल सकते हैं।</value>
@@ -1497,7 +1503,7 @@
     <value>साफ़ रेखा वाले आइकन जो आपकी थीम के रंगों का पालन करते हैं।</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX में नए आइकन हैं। अपनी पसंद का रूप चुनें।</value>
+    <value>DSCapture में नए आइकन हैं। अपनी पसंद का रूप चुनें।</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>अपने आइकन चुनें</value>
@@ -1506,13 +1512,13 @@
     <value>इस पथ पर छवि नहीं लिखी जा सकी:</value>
   </data>
   <data name="IntegrationHelpers_EditWithShareX" xml:space="preserve">
-    <value>ShareX छवि संपादक में संपादित करें</value>
+    <value>DSCapture छवि संपादक में संपादित करें</value>
   </data>
   <data name="IntegrationHelpers_EditWithShareXPhotoEditor" xml:space="preserve">
-    <value>ShareX फ़ोटो संपादक में संपादित करें</value>
+    <value>DSCapture फ़ोटो संपादक में संपादित करें</value>
   </data>
   <data name="IntegrationHelpers_UploadWithShareX" xml:space="preserve">
-    <value>ShareX से अपलोड करें</value>
+    <value>DSCapture से अपलोड करें</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -1527,7 +1533,7 @@
     <value>आप एक बड़ी फ़ाइल अपलोड करने वाले हैं।</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - बड़ी फ़ाइल अपलोड</value>
+    <value>DSCapture - बड़ी फ़ाइल अपलोड</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>डीबग लॉग में संवेदनशील जानकारी हो सकती है। क्या आप वास्तव में जारी रखना चाहते हैं?</value>
@@ -1782,7 +1788,7 @@
     <value>डीबग लॉग दिखाएँ...</value>
   </data>
   <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
-    <value>ShareX दिखाएँ</value>
+    <value>DSCapture दिखाएँ</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>आँकड़े...</value>
@@ -1926,7 +1932,7 @@
     <value>फ़ाइल पथ</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>यहाँ छोड़ी गई फ़ाइलें ShareX द्वारा अपलोड की जाएँगी।</value>
+    <value>यहाँ छोड़ी गई फ़ाइलें DSCapture द्वारा अपलोड की जाएँगी।</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>फ़ोल्डर</value>
@@ -2019,7 +2025,7 @@
     <value>चुना गया URL साझा करें</value>
   </data>
   <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
-    <value>ShareX हॉटकी</value>
+    <value>DSCapture हॉटकी</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>चुना गया URL संक्षिप्त करें</value>
@@ -2049,7 +2055,7 @@
     <value>पाठ</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>यहाँ छोड़ा गया पाठ ShareX द्वारा अपलोड किया जाएगा।</value>
+    <value>यहाँ छोड़ा गया पाठ DSCapture द्वारा अपलोड किया जाएगा।</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>थंबनेल फ़ाइल</value>
@@ -2091,7 +2097,7 @@
     <value>क्या आप वास्तव में {0} फ़ाइलें अपलोड करना चाहते हैं?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - फ़ाइलें अपलोड करें</value>
+    <value>DSCapture - फ़ाइलें अपलोड करें</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>अपलोड करें</value>
@@ -2104,7 +2110,7 @@
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>फ़ाइल "{0}" तक पहुँच नहीं है।
-व्यक्तिगत फ़ोल्डर पथ बदलने के लिए ShareX को व्यवस्थापक के रूप में चलाएँ।</value>
+व्यक्तिगत फ़ोल्डर पथ बदलने के लिए DSCapture को व्यवस्थापक के रूप में चलाएँ।</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>जोड़ें...</value>
@@ -2173,7 +2179,7 @@
     <value>चित्र लेने के बाद की क्रियाओं के बिना कार्य त्वरित कार्य मेनू में विभाजक के रूप में दिखाई देता है।</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - त्वरित कार्य मेनू संपादक</value>
+    <value>DSCapture - त्वरित कार्य मेनू संपादक</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -2260,7 +2266,7 @@
     <value>स्क्रीनशॉट विलंब: {0} सेकंड</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - त्रुटि</value>
+    <value>DSCapture - त्रुटि</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>बैकअप निर्यात करते समय त्रुटि:
@@ -2271,15 +2277,15 @@
 {0}</value>
   </data>
   <data name="ShareXCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>स्क्रीन रिकॉर्डिंग सक्रिय होने पर ShareX बंद नहीं किया जा सकता।
+    <value>स्क्रीन रिकॉर्डिंग सक्रिय होने पर DSCapture बंद नहीं किया जा सकता।
 
 क्या आप सक्रिय स्क्रीन रिकॉर्डिंग निरस्त करना चाहते हैं?</value>
   </data>
   <data name="ShareXIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX सिस्टम ट्रे में छोटा किया गया है।</value>
+    <value>DSCapture सिस्टम ट्रे में छोटा किया गया है।</value>
   </data>
   <data name="ShareXIsUpToDate" xml:space="preserve">
-    <value>ShareX अद्यतन है!</value>
+    <value>DSCapture अद्यतन है!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -2291,7 +2297,7 @@
     <value>संक्षिप्त करें</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - URL संक्षिप्त करें</value>
+    <value>DSCapture - URL संक्षिप्त करें</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2315,19 @@
     <value>विस्तृत</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>ShareX डाउनलोड करने के लिए धन्यवाद</value>
+    <value>DSCapture डाउनलोड करने के लिए धन्यवाद</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>सिस्टम सेटिंग का उपयोग करें</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>ShareX में आपका स्वागत है</value>
+    <value>DSCapture में आपका स्वागत है</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>क्या आप "{0}" अनुकूलित अपलोडर जोड़ना चाहते हैं?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - अनुकूलित अपलोडर पुष्टि</value>
+    <value>DSCapture - अनुकूलित अपलोडर पुष्टि</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>फ़ाइल मौजूद नहीं है:
@@ -2771,6 +2777,9 @@
   <data name="TaskSettingsWindow_MoveUp" xml:space="preserve">
     <value>ऊपर ले जाएँ</value>
   </data>
+  <data name="TaskSettingsWindow_PreferSelectionKeys" xml:space="preserve">
+    <value>चयन करते समय टूलबार कुंजियों के बजाय DSCapture कुंजियों का उपयोग करें</value>
+  </data>
   <data name="TaskSettingsWindow_MultiRegionMode" xml:space="preserve">
     <value>बहु-क्षेत्र मोड</value>
   </data>
@@ -3096,10 +3105,10 @@
     <value>छाया ऑफ़सेट:</value>
   </data>
   <data name="TaskSettingsWindow_ShareXTaskSettings" xml:space="preserve">
-    <value>ShareX - कार्य सेटिंग</value>
+    <value>DSCapture - कार्य सेटिंग</value>
   </data>
   <data name="TaskSettingsWindow_ShareXTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - {0} के लिए कार्य सेटिंग</value>
+    <value>DSCapture - {0} के लिए कार्य सेटिंग</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>केंद्र क्रॉसहेयर दिखाएँ</value>
@@ -3336,7 +3345,7 @@
     <value>डाउनलोड और अपलोड करने का URL</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - URL अपलोड</value>
+    <value>DSCapture - URL अपलोड</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3423,7 @@
     <value>क्या आप क्लिपबोर्ड अपलोड फिर आज़माना चाहते हैं?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
-    <value>आपका एंटीवायरस सॉफ़्टवेयर या Windows की नियंत्रित फ़ोल्डर पहुँच सुविधा ShareX को रोक सकती है।</value>
+    <value>आपका एंटीवायरस सॉफ़्टवेयर या Windows की नियंत्रित फ़ोल्डर पहुँच सुविधा DSCapture को रोक सकती है।</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>आपके सिस्टम व्यवस्थापक ने अपलोड सुविधा अक्षम की है।</value>

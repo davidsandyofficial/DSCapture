@@ -81,6 +81,7 @@ internal sealed class MainForm
         if (hotkeyManager == null)
         {
             hotkeyManager = new HotkeyManager(_hotkeyHost);
+            HotkeyFocusGuard.Initialize(hotkeyManager);
             hotkeyManager.HotkeyTrigger += HandleHotkeys;
             ApplicationState.HotkeyManager = hotkeyManager;
         }

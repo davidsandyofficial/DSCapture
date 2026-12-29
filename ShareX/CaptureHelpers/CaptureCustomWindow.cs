@@ -44,7 +44,7 @@ namespace ShareX
 
                 if (hWnd == IntPtr.Zero)
                 {
-                    MessageBox.Show(Strings.UnableToFindAWindowWithSpecifiedWindowTitle, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(Strings.UnableToFindAWindowWithSpecifiedWindowTitle, "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 else
                 {

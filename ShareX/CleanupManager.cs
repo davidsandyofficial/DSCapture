@@ -54,7 +54,7 @@ namespace ShareX
 
                     if (settings.AutoCleanupLogFiles)
                     {
-                        CleanupFolder(AppPaths.LogsFolder, "ShareX-Log-*.txt", keepFileCount);
+                        CleanupFolder(AppPaths.LogsFolder, "DSCapture-Log-*.txt", keepFileCount);
                     }
                 }
             }
@@ -96,13 +96,13 @@ namespace ShareX
 
             if (!string.IsNullOrEmpty(tempFolder))
             {
-                string folderPath = Path.Combine(tempFolder, "ShareX");
+                string folderPath = Path.Combine(tempFolder, ApplicationInfo.Name);
 
                 if (Directory.Exists(folderPath))
                 {
                     Directory.Delete(folderPath, true);
 
-                    DebugHelper.WriteLine($"ShareX temp folder cleaned: {folderPath}");
+                    DebugHelper.WriteLine($"DSCapture temp folder cleaned: {folderPath}");
                 }
             }
         }

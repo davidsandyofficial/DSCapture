@@ -1,9 +1,11 @@
 <Project>
   <PropertyGroup>
     <Company>ShareX Team</Company>
-    <Product>ShareX</Product>
-    <Copyright>Copyright (c) 2007-2026 ShareX Team</Copyright>
-    <Version>22.5.0</Version>
+    <Product>DSCapture</Product>
+    <Copyright>Copyright (c) 2007-2026 ShareX Team. DSCapture changes (c) 2026 David Sandy, https://davidsandyofficial.com/</Copyright>
+    <PackageProjectUrl>https://davidsandyofficial.com/app/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/davidsandyofficial/DSCapture</RepositoryUrl>
+    <Version>22.5.2</Version>
     <EmbeddedResourceUseDependentUponConvention>true</EmbeddedResourceUseDependentUponConvention>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>

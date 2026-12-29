@@ -43,7 +43,7 @@
     <value>Elimina (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Elimina tutto (Shift+Delete)</value>
+    <value>Elimina tutto (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Intensità effetto</value>
@@ -373,10 +373,10 @@ Gli appunti non contengono un’immagine.</value>
     <value>Incolla</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Fissa immagine sullo schermo (Ctrl+P)</value>
+    <value>Fissa immagine sullo schermo (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Stampa immagine... (Ctrl+Shift+P)</value>
+    <value>Stampa immagine... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Proporzioni</value>
@@ -1306,7 +1306,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Dimensioni: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor immagini</value>
+    <value>DSCapture - Editor immagini</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Sfondo:</value>

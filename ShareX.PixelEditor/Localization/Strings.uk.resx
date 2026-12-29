@@ -1795,9 +1795,9 @@
     <value>Піксельний редактор</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Піксельний редактор</value>
+    <value>DSCapture - Піксельний редактор</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Піксельний редактор</value>
+    <value>{0} - DSCapture - Піксельний редактор</value>
   </data>
 </root>

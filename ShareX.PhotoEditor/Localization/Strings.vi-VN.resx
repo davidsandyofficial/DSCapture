@@ -1909,7 +1909,7 @@
     <value>Đưa xuống dưới cùng</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Gửi tới ShareX (tác vụ sau khi chụp)</value>
+    <value>Gửi tới DSCapture (tác vụ sau khi chụp)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Đặt cỡ chữ</value>
@@ -1927,7 +1927,7 @@
     <value>Hình {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Chia sẻ bằng ShareX</value>
+    <value>Chia sẻ bằng DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Hiện</value>
@@ -2047,7 +2047,7 @@
     <value>Hủy liên kết các lớp</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Tải lên với ShareX</value>
+    <value>Tải lên với DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Chiều dọc</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Tài liệu: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Trình chỉnh sửa ảnh - ShareX</value>
+    <value>{0} - Trình chỉnh sửa ảnh - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Không lưu</value>
@@ -3385,7 +3385,7 @@
     <value>Khung nhìn: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Trình chỉnh sửa ảnh</value>
+    <value>DSCapture - Trình chỉnh sửa ảnh</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Phân chia nhỏ:</value>

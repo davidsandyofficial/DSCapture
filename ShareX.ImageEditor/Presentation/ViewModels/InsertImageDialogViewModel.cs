@@ -33,7 +33,9 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
     {
         Center,
         CanvasExpandDown,
-        CanvasExpandRight
+        CanvasExpandRight,
+        CanvasExpandUp,
+        CanvasExpandLeft
     }
 
     public partial class InsertImageDialogViewModel : ObservableObject

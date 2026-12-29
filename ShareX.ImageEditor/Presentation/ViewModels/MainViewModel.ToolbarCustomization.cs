@@ -93,6 +93,13 @@ namespace ShareX.ImageEditor.Presentation.ViewModels
             IsModalOpen = true;
         }
 
+        /// <summary>Whether a toolbar item, other than the one with the ignored id, uses this hotkey.</summary>
+        public bool IsToolbarHotkey(Key key, KeyModifiers modifiers, string? ignoredItemId = null)
+        {
+            return _toolbarItems.Any(item => !string.Equals(item.Id, ignoredItemId, StringComparison.OrdinalIgnoreCase) &&
+                item.Hotkeys.Any(hotkey => ToolbarHotkeyHelper.Matches(hotkey, key, modifiers)));
+        }
+
         /// <summary>Uses the toolbar item with this hotkey, if there is one.</summary>
         public bool TrySelectToolForToolbarHotkey(Key key, KeyModifiers modifiers)
         {

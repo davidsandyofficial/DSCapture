@@ -25,6 +25,7 @@
 
 using Avalonia;
 using Avalonia.Controls;
+using Avalonia.Input.Platform;
 using Avalonia.Media;
 using Avalonia.Platform;
 using Avalonia.Platform.Storage;
@@ -228,6 +229,99 @@ namespace ShareX.ImageEditor.Presentation.Views
             return completionSource.Task;
         }
 
+        /// <summary>
+        /// Whether a key may replace the image without asking: nothing unsaved is lost and no capture is waiting for the result.
+        /// </summary>
+        private bool CanReplaceImage(MainViewModel vm) => !_isWorkspaceHostMode && !vm.UseContinueWorkflow && !vm.IsDirty;
+
+        /// <summary>Opens the previous or next file with the same extension in the folder of the current file.</summary>
+        private void OpenNeighborFile(MainViewModel vm, int offset)
+        {
+            if (string.IsNullOrEmpty(vm.ImageFilePath) || !CanReplaceImage(vm))
+            {
+                return;
+            }
+
+            try
+            {
+                string currentPath = Path.GetFullPath(vm.ImageFilePath);
+                string extension = Path.GetExtension(currentPath);
+                List<string> files = Directory.EnumerateFiles(Path.GetDirectoryName(currentPath)!)
+                    .Where(file => Path.GetExtension(file).Equals(extension, StringComparison.OrdinalIgnoreCase))
+                    .OrderBy(file => file, StringComparer.CurrentCultureIgnoreCase)
+                    .ToList();
+                int index = files.FindIndex(file => file.Equals(currentPath, StringComparison.OrdinalIgnoreCase));
+
+                if (index >= 0 && index + offset >= 0 && index + offset < files.Count)
+                {
+                    vm.RequestLoadRecentFile(files[index + offset]);
+                }
+            }
+            catch (Exception ex)
+            {
+                EditorServices.ReportWarning(nameof(EditorView), "Failed to open the previous or next image file.", ex);
+            }
+        }
+
+        /// <summary>Enlarges the canvas on one side and pastes the clipboard image there.</summary>
+        private async Task PasteBesideImageAsync(InsertImagePlacement placement)
+        {
+            try
+            {
+                SKBitmap? skBitmap = await GetClipboardImageAsync();
+                if (skBitmap == null)
+                {
+                    return;
+                }
+
+                if (_workspaceDisposed || DataContext is not MainViewModel vm)
+                {
+                    skBitmap.Dispose();
+                }
+                else if (!vm.HasPreviewImage || _editorCore.SourceImage == null)
+                {
+                    LoadBitmapIntoEditor(vm, skBitmap, null);
+                }
+                else
+                {
+                    await InsertImageWithPlacementAsync(skBitmap, placement);
+                }
+            }
+            catch (Exception ex)
+            {
+                EditorServices.ReportWarning(nameof(EditorView), "Failed to paste beside the image.", ex);
+            }
+        }
+
+        private async Task<SKBitmap?> GetClipboardImageAsync()
+        {
+            var clipboard = TopLevel.GetTopLevel(this)?.Clipboard;
+            if (clipboard == null)
+            {
+                return null;
+            }
+
+            var files = await clipboard.TryGetFilesAsync();
+            if (files != null)
+            {
+                foreach (IStorageFile file in files.OfType<IStorageFile>())
+                {
+                    using var stream = await file.OpenReadAsync();
+                    using var memoryStream = new MemoryStream();
+                    await stream.CopyToAsync(memoryStream);
+                    memoryStream.Position = 0;
+
+                    if (SKBitmap.Decode(memoryStream) is SKBitmap fileBitmap)
+                    {
+                        return fileBitmap;
+                    }
+                }
+            }
+
+            var clipboardBitmap = await clipboard.TryGetBitmapAsync();
+            return clipboardBitmap == null ? null : BitmapConversionHelpers.ToSKBitmap(clipboardBitmap);
+        }
+
         private async Task InsertImageWithPlacementAsync(SKBitmap skBitmap, InsertImagePlacement placement)
         {
             int canvasWidth = (int)Math.Round(_editorCore.CanvasSize.Width);
@@ -256,6 +350,16 @@ namespace ShareX.ImageEditor.Presentation.Views
                     int bottomPadding = Math.Max(0, skBitmap.Height - canvasHeight);
                     _editorCore.ResizeCanvas(top: 0, right: skBitmap.Width, bottom: bottomPadding, left: 0, backgroundColor: SKColors.Transparent);
                     position = new Point(canvasWidth, 0);
+                    waitForResizeSync = true;
+                    break;
+                case InsertImagePlacement.CanvasExpandUp:
+                    _editorCore.ResizeCanvas(top: skBitmap.Height, right: Math.Max(0, skBitmap.Width - canvasWidth), bottom: 0, left: 0, backgroundColor: SKColors.Transparent);
+                    position = new Point(0, 0);
+                    waitForResizeSync = true;
+                    break;
+                case InsertImagePlacement.CanvasExpandLeft:
+                    _editorCore.ResizeCanvas(top: 0, right: 0, bottom: Math.Max(0, skBitmap.Height - canvasHeight), left: skBitmap.Width, backgroundColor: SKColors.Transparent);
+                    position = new Point(0, 0);
                     waitForResizeSync = true;
                     break;
             }

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or share DSCapture, please credit it as below."
+title: "DSCapture"
+type: software
+abstract: "Free, open source screen capture, screenshot annotation and screen recording program for Windows with keyboard shortcuts for every capture type. Fork of ShareX."
+authors:
+  - given-names: David
+    family-names: Sandy
+    website: "https://davidsandyofficial.com/"
+  - name: "ShareX Team"
+    website: "https://github.com/ShareX/ShareX"
+version: 22.5.2
+date-released: 2026-12-28
+license: GPL-3.0-only
+url: "https://davidsandyofficial.com/app/"
+repository-code: "https://github.com/davidsandyofficial/DSCapture"
+keywords:
+  - screenshot
+  - screen capture
+  - screen recorder
+  - windows
+  - annotation

@@ -46,6 +46,9 @@ namespace ShareX
         public HotkeysToggledEventHandler HotkeysToggledTrigger;
 
         private IHotkeyHost hotkeyHost;
+        private InputKey[] releasedKeys = [];
+        private static readonly Lazy<HashSet<(HotkeyType, InputKey)>> defaultHotkeys = new(() =>
+            GetDefaultHotkeyList().Select(x => (x.TaskSettings.Job, x.HotkeyInfo.Hotkey)).ToHashSet());
 
         public HotkeyManager(IHotkeyHost host)
         {
@@ -103,7 +106,8 @@ namespace ShareX
             {
                 UnregisterHotkey(hotkeySetting, false);
 
-                if (hotkeySetting.HotkeyInfo.Status != HotkeyStatus.Registered && hotkeySetting.HotkeyInfo.IsValidHotkey)
+                if (hotkeySetting.HotkeyInfo.Status != HotkeyStatus.Registered && hotkeySetting.HotkeyInfo.IsValidHotkey &&
+                    !UsesKey(hotkeySetting, releasedKeys))
                 {
                     hotkeyHost.RegisterHotkey(hotkeySetting.HotkeyInfo);
 
@@ -126,6 +130,40 @@ namespace ShareX
             {
                 Hotkeys.Add(hotkeySetting);
             }
+        }
+
+        /// <summary>
+        /// Unregisters the default Ctrl + Shift hotkeys that use these keys, and registers the ones released before again.
+        /// Hotkeys that the user set are never released.
+        /// </summary>
+        public void ReleaseKeys(InputKey[] keys)
+        {
+            InputKey[] previousKeys = releasedKeys;
+            releasedKeys = keys;
+
+            if (Hotkeys == null || hotkeyHost.IsClosing || keys.SequenceEqual(previousKeys))
+            {
+                return;
+            }
+
+            foreach (HotkeySettings hotkeySetting in Hotkeys.ToArray())
+            {
+                if (UsesKey(hotkeySetting, keys))
+                {
+                    UnregisterHotkey(hotkeySetting, false);
+                }
+                else if (UsesKey(hotkeySetting, previousKeys))
+                {
+                    RegisterHotkey(hotkeySetting);
+                }
+            }
+        }
+
+        private static bool UsesKey(HotkeySettings hotkeySetting, InputKey[] keys)
+        {
+            HotkeyInfo hotkeyInfo = hotkeySetting.HotkeyInfo;
+            return !hotkeyInfo.Win && hotkeyInfo.ModifiersKeys == (InputKey.Control | InputKey.Shift) && keys.Contains(hotkeyInfo.KeyCode) &&
+                hotkeySetting.TaskSettings != null && defaultHotkeys.Value.Contains((hotkeySetting.TaskSettings.Job, hotkeyInfo.Hotkey));
         }
 
         public void RegisterAllHotkeys()
@@ -204,7 +242,7 @@ namespace ShareX
                 string hotkeyText = failedHotkeysList.Count > 1 ? Strings.HotkeyManager_ShowFailedHotkeys_hotkeys : Strings.HotkeyManager_ShowFailedHotkeys_hotkey;
                 string text = string.Format(Strings.HotkeyManager_ShowFailedHotkeys_Unable_to_register_hotkey, hotkeyText, failedHotkeys);
 
-                MessageBox.Show(text, "ShareX - " + Strings.HotkeyManager_ShowFailedHotkeys_Hotkey_registration_failed, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show(text, "DSCapture - " + Strings.HotkeyManager_ShowFailedHotkeys_Hotkey_registration_failed, MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -224,9 +262,28 @@ namespace ShareX
         {
             return new List<HotkeySettings>
             {
-                new HotkeySettings(HotkeyType.RectangleRegion, InputKey.Control | InputKey.PrintScreen),
-                new HotkeySettings(HotkeyType.PrintScreen, InputKey.PrintScreen),
+                // DSCapture defaults
+                new HotkeySettings(HotkeyType.ActiveMonitor, InputKey.PrintScreen),
                 new HotkeySettings(HotkeyType.ActiveWindow, InputKey.Alt | InputKey.PrintScreen),
+                new HotkeySettings(HotkeyType.FullscreenReversed, InputKey.Control | InputKey.PrintScreen),
+                new HotkeySettings(HotkeyType.ActiveWindowReversed, InputKey.Control | InputKey.Alt | InputKey.PrintScreen),
+                new HotkeySettings(HotkeyType.ActiveMonitor, InputKey.Control | InputKey.Shift | InputKey.F),
+                new HotkeySettings(HotkeyType.PrintScreen, InputKey.Control | InputKey.Shift | InputKey.V),
+                new HotkeySettings(HotkeyType.WindowOrControl, InputKey.Control | InputKey.Shift | InputKey.W),
+                new HotkeySettings(HotkeyType.ActiveWindow, InputKey.Control | InputKey.Shift | InputKey.A),
+                new HotkeySettings(HotkeyType.ActiveWindowClientArea, InputKey.Control | InputKey.Shift | InputKey.C),
+                new HotkeySettings(HotkeyType.RectangleRegion, InputKey.Control | InputKey.Shift | InputKey.R),
+                new HotkeySettings(HotkeyType.ScrollingCapture, InputKey.Control | InputKey.Shift | InputKey.G),
+                new HotkeySettings(HotkeyType.ScrollingCapture, InputKey.Control | InputKey.Shift | InputKey.S),
+                new HotkeySettings(HotkeyType.WindowOrControl, InputKey.Control | InputKey.Shift | InputKey.B),
+                new HotkeySettings(HotkeyType.FreehandRegion, InputKey.Control | InputKey.Shift | InputKey.H),
+                new HotkeySettings(HotkeyType.MultiRegion, InputKey.Control | InputKey.Shift | InputKey.M),
+                new HotkeySettings(HotkeyType.PanLastRegion, InputKey.Control | InputKey.Shift | InputKey.P),
+                new HotkeySettings(HotkeyType.RepeatLastCapture, InputKey.Control | InputKey.Shift | InputKey.F11),
+                new HotkeySettings(HotkeyType.ActiveWindowCustomSize, InputKey.Control | InputKey.Shift | InputKey.X),
+                new HotkeySettings(HotkeyType.OCR, InputKey.Control | InputKey.Shift | InputKey.O),
+                new HotkeySettings(HotkeyType.StopAutoCapture, InputKey.Shift | InputKey.F11),
+                // Kept from ShareX
                 new HotkeySettings(HotkeyType.ScreenRecorder, InputKey.Shift | InputKey.PrintScreen),
                 new HotkeySettings(HotkeyType.ScreenRecorderGIF, InputKey.Control | InputKey.Shift | InputKey.PrintScreen)
             };

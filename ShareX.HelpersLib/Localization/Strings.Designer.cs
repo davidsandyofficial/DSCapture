@@ -1352,6 +1352,15 @@ namespace ShareX.HelpersLib.Localization {
         }
 
         public static string HotkeyType_AnimatedGifTrimmer => ResourceManager.GetString("HotkeyType_AnimatedGifTrimmer", resourceCulture);
+        public static string HotkeyType_ActiveWindowClientArea => ResourceManager.GetString("HotkeyType_ActiveWindowClientArea", resourceCulture);
+        public static string HotkeyType_ActiveWindowCustomSize => ResourceManager.GetString("HotkeyType_ActiveWindowCustomSize", resourceCulture);
+        public static string HotkeyType_ActiveWindowReversed => ResourceManager.GetString("HotkeyType_ActiveWindowReversed", resourceCulture);
+        public static string HotkeyType_FullscreenReversed => ResourceManager.GetString("HotkeyType_FullscreenReversed", resourceCulture);
+        public static string HotkeyType_FreehandRegion => ResourceManager.GetString("HotkeyType_FreehandRegion", resourceCulture);
+        public static string HotkeyType_MultiRegion => ResourceManager.GetString("HotkeyType_MultiRegion", resourceCulture);
+        public static string HotkeyType_WindowOrControl => ResourceManager.GetString("HotkeyType_WindowOrControl", resourceCulture);
+        public static string HotkeyType_PanLastRegion => ResourceManager.GetString("HotkeyType_PanLastRegion", resourceCulture);
+        public static string HotkeyType_RepeatLastCapture => ResourceManager.GetString("HotkeyType_RepeatLastCapture", resourceCulture);
         public static string AfterCaptureTasks_OpenInPhotoEditor => ResourceManager.GetString("AfterCaptureTasks_OpenInPhotoEditor", resourceCulture);
         public static string HotkeyType_RectangleTransparent => ResourceManager.GetString("HotkeyType_RectangleTransparent", resourceCulture);
         public static string TaskViewMode_ListView => ResourceManager.GetString("TaskViewMode_ListView", resourceCulture);

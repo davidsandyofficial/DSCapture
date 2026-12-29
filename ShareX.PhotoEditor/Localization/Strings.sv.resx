@@ -1909,7 +1909,7 @@
     <value>Flytta längst bak</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Skicka till ShareX (uppgifter efter tagning)</value>
+    <value>Skicka till DSCapture (uppgifter efter tagning)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Ange teckenstorlek</value>
@@ -1927,7 +1927,7 @@
     <value>Form {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Dela med ShareX</value>
+    <value>Dela med DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Visa</value>
@@ -2047,7 +2047,7 @@
     <value>Ta bort länk för lager</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Ladda upp med ShareX</value>
+    <value>Ladda upp med DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Lodrät</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoredigerare - ShareX</value>
+    <value>{0} - Fotoredigerare - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Spara inte</value>
@@ -3385,7 +3385,7 @@
     <value>Vy: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoredigerare</value>
+    <value>DSCapture - Fotoredigerare</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Underavdelningar:</value>

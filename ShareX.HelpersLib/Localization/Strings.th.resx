@@ -365,7 +365,7 @@
     <value>มาตรฐาน สี</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวเลือกสี</value>
+    <value>DSCapture - ตัวเลือกสี</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>เหลือง %</value>
@@ -431,7 +431,7 @@
     <value>ติดตั้ง</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ดาวน์โหลดการอัปเดต ShareX และไฟล์ที่จำเป็นอื่นๆ</value>
+    <value>ดาวน์โหลดการอัปเดต DSCapture และไฟล์ที่จำเป็นอื่นๆ</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>ดาวน์โหลด</value>
@@ -443,12 +443,12 @@
     <value>ลายเซ็นดิจิทัลไม่ถูกต้อง</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows ไม่สามารถตรวจสอบลายเซ็นดิจิทัลที่ถูกต้องสำหรับโปรแกรมติดตั้งที่ดาวน์โหลดมาได้ ไฟล์อาจถูกแก้ไขหรืออาจไม่ใช่โปรแกรมติดตั้ง ShareX อย่างเป็นทางการ
+    <value>Windows ไม่สามารถตรวจสอบลายเซ็นดิจิทัลที่ถูกต้องสำหรับโปรแกรมติดตั้งที่ดาวน์โหลดมาได้ ไฟล์อาจถูกแก้ไขหรืออาจไม่ใช่โปรแกรมติดตั้ง DSCapture อย่างเป็นทางการ
 
 คุณยังต้องการเรียกใช้หรือไม่?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวดาวน์โหลดไฟล์</value>
+    <value>DSCapture - ตัวดาวน์โหลดไฟล์</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>ขนาดสัมบูรณ์</value>
@@ -505,7 +505,7 @@
     <value>ส่ง ข้อบกพร่อง รายงาน</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - ข้อผิดพลาด</value>
+    <value>DSCapture - ข้อผิดพลาด</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>ไม่คาดคิด เกิดข้อผิดพลาด.</value>
@@ -551,6 +551,33 @@
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>จานสี quantizer grayscale 256 สี</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>จับภาพหน้าต่างที่ใช้งานโดยไม่มีแถบชื่อและขอบ</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>จับภาพหน้าต่างที่ใช้งานตามขนาดที่เลือก</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>จับภาพหน้าต่างที่ใช้งานโดยสลับสีดำและขาว</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>จับภาพพื้นที่แบบวาดอิสระ</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>จับภาพทั้งหน้าจอโดยสลับสีดำและขาว</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>จับภาพหลายพื้นที่</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>ย้ายพื้นที่ล่าสุดแล้วจับภาพ</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>ทำการจับภาพล่าสุดซ้ำ</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>จับภาพหน้าต่างหรือตัวควบคุม</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>เฉดสี: {0:0.0}°, ความอิ่มตัวของสี: {1:0.0}%, ความสว่าง: {2:0.0}%</value>
@@ -670,7 +697,7 @@
     <value>ลากแล้ววาง อัปโหลด</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>ออกจาก ShareX</value>
+    <value>ออกจาก DSCapture</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>อัปโหลด ไฟล์</value>
@@ -898,7 +925,7 @@
     <value>เปิดรูปภาพ</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวแสดงรูปภาพ</value>
+    <value>DSCapture - ตัวแสดงรูปภาพ</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>สี่เหลี่ยมขนาดใหญ่</value>
@@ -922,7 +949,7 @@
     <value>อินพุต</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
@@ -949,7 +976,7 @@
     <value>ผลลัพธ์</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>โดยอัตโนมัติ ตรวจจับ</value>
@@ -1042,7 +1069,7 @@
     <value>ตัวอย่าง...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวเลือกการพิมพ์</value>
+    <value>DSCapture - ตัวเลือกการพิมพ์</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 วัน</value>
@@ -1390,7 +1417,7 @@
     <value>อัปเดต พร้อมใช้งาน</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>มีอัปเดต ShareX</value>
+    <value>มีอัปเดต DSCapture</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>มุมมอง บันทึกการเปลี่ยนแปลง</value>

@@ -43,7 +43,7 @@
     <value>Löschen (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Alle löschen (Shift+Delete)</value>
+    <value>Alle löschen (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Effektstärke</value>
@@ -373,10 +373,10 @@ Die Zwischenablage enthält kein Bild.</value>
     <value>Einfügen</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Bild auf dem Bildschirm anheften (Ctrl+P)</value>
+    <value>Bild auf dem Bildschirm anheften (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Bild drucken... (Ctrl+Shift+P)</value>
+    <value>Bild drucken... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Seitenverhältnis</value>
@@ -1306,7 +1306,7 @@ Die Zwischenablage enthält kein Bild.</value>
     <value>Größe: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Bildeditor</value>
+    <value>DSCapture – Bildeditor</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Hintergrund:</value>

@@ -365,7 +365,7 @@
     <value>צבעים רגילים</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - בורר צבעים</value>
+    <value>DSCapture - בורר צבעים</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>צהוב %</value>
@@ -431,7 +431,7 @@
     <value>התקן</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>הורד עדכוני ShareX וקבצים נדרשים אחרים.</value>
+    <value>הורד עדכוני DSCapture וקבצים נדרשים אחרים.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>הורדה</value>
@@ -443,12 +443,12 @@
     <value>חתימה דיגיטלית לא חוקית</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows לא הצליח לאמת חתימה דיגיטלית חוקית עבור תוכנית ההתקנה שהורדה. ייתכן שהקובץ שונה או שאינו תוכנית התקנה רשמית של ShareX.
+    <value>Windows לא הצליח לאמת חתימה דיגיטלית חוקית עבור תוכנית ההתקנה שהורדה. ייתכן שהקובץ שונה או שאינו תוכנית התקנה רשמית של DSCapture.
 
 האם עדיין ברצונך להפעיל אותו?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - הורדת קבצים</value>
+    <value>DSCapture - הורדת קבצים</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>גודל מוחלט</value>
@@ -505,7 +505,7 @@
     <value>שליחת דוח באגים</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - שגיאה</value>
+    <value>DSCapture - שגיאה</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>אירעה שגיאה בלתי צפויה.</value>
@@ -551,6 +551,33 @@
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>Palette quantizer בגווני אפור 256 צבעים</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>לכידת החלון הפעיל ללא שורת כותרת וגבולות</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>לכידת החלון הפעיל בגודל נבחר</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>לכידת החלון הפעיל עם החלפת שחור ולבן</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>לכידת אזור ביד חופשית</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>לכידת כל המסך עם החלפת שחור ולבן</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>לכידת מספר אזורים</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>הזזת האזור האחרון ולכידתו</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>חזרה על הלכידה האחרונה</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>לכידת חלון או פקד</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>גוון: {0:0.0}°, רוויה: {1:0.0}%, בהירות: {2:0.0}%</value>
@@ -670,7 +697,7 @@
     <value>גרור ושחרר העלאה</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>צא מ-ShareX</value>
+    <value>צא מ-DSCapture</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>העלה קובץ</value>
@@ -898,7 +925,7 @@
     <value>פתיחת תמונה</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - מציג תמונות</value>
+    <value>DSCapture - מציג תמונות</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>ריבוע גדול</value>
@@ -922,7 +949,7 @@
     <value>קלט</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>ביטול</value>
@@ -949,7 +976,7 @@
     <value>פלט</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>זהה אוטומטית</value>
@@ -1042,7 +1069,7 @@
     <value>תצוגה מקדימה...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - אפשרויות הדפסה</value>
+    <value>DSCapture - אפשרויות הדפסה</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>יום אחד</value>
@@ -1390,7 +1417,7 @@
     <value>קיים עדכון</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>קיים עדכון ל-ShareX</value>
+    <value>קיים עדכון ל-DSCapture</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>הצגת יומן שינויים</value>

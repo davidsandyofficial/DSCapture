@@ -1909,7 +1909,7 @@
     <value>Naar achtergrond</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>Naar ShareX sturen (taken na vastleggen)</value>
+    <value>Naar DSCapture sturen (taken na vastleggen)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Tekengrootte instellen</value>
@@ -1927,7 +1927,7 @@
     <value>Vorm {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>Delen met ShareX</value>
+    <value>Delen met DSCapture</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Tonen</value>
@@ -2047,7 +2047,7 @@
     <value>Lagen ontkoppelen</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>Upload met ShareX</value>
+    <value>Upload met DSCapture</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Verticaal</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Doc: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Foto-editor - ShareX</value>
+    <value>{0} - Foto-editor - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Niet opslaan</value>
@@ -3385,7 +3385,7 @@
     <value>Weergave: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Foto-editor</value>
+    <value>DSCapture - Foto-editor</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Onderverdelingen:</value>

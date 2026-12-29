@@ -47,6 +47,11 @@ namespace ShareX
         {
             if (commands != null && commands.Count > 0)
             {
+                if (await CaptureCommandLine.TryRunAsync(commands))
+                {
+                    return;
+                }
+
                 TaskSettings taskSettings = FindCLITask(commands);
 
                 foreach (CLICommand command in commands)

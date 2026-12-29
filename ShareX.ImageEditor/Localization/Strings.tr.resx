@@ -43,7 +43,7 @@
     <value>Sil (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>Tümünü sil (Shift+Delete)</value>
+    <value>Tümünü sil (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>Efekt gücü</value>
@@ -373,10 +373,10 @@ Panoda görüntü yok.</value>
     <value>Yapıştır</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>Resmi ekrana sabitle (Ctrl+P)</value>
+    <value>Resmi ekrana sabitle (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>Resmi yazdır... (Ctrl+Shift+P)</value>
+    <value>Resmi yazdır... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>Oran</value>
@@ -1306,7 +1306,7 @@ Panoda görüntü yok.</value>
     <value>Boyut: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Resim düzenleyici</value>
+    <value>DSCapture - Resim düzenleyici</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Arka plan:</value>

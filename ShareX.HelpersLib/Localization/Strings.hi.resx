@@ -365,7 +365,7 @@
     <value>मानक रंग</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - रंग चयनकर्ता</value>
+    <value>DSCapture - रंग चयनकर्ता</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>पीला %</value>
@@ -431,7 +431,7 @@
     <value>स्थापित करें</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ShareX अपडेट और अन्य आवश्यक फ़ाइलें डाउनलोड करें।</value>
+    <value>DSCapture अपडेट और अन्य आवश्यक फ़ाइलें डाउनलोड करें।</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>डाउनलोड करें</value>
@@ -443,12 +443,12 @@
     <value>अमान्य डिजिटल हस्ताक्षर</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows डाउनलोड किए गए इंस्टॉलर के लिए मान्य डिजिटल हस्ताक्षर सत्यापित नहीं कर सका। हो सकता है कि फ़ाइल में बदलाव किया गया हो या यह आधिकारिक ShareX इंस्टॉलर न हो।
+    <value>Windows डाउनलोड किए गए इंस्टॉलर के लिए मान्य डिजिटल हस्ताक्षर सत्यापित नहीं कर सका। हो सकता है कि फ़ाइल में बदलाव किया गया हो या यह आधिकारिक DSCapture इंस्टॉलर न हो।
 
 क्या आप फिर भी इसे चलाना चाहते हैं?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - फ़ाइल डाउनलोडर</value>
+    <value>DSCapture - फ़ाइल डाउनलोडर</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>निरपेक्ष आकार</value>
@@ -505,7 +505,7 @@
     <value>बग रिपोर्ट भेजें</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - त्रुटि</value>
+    <value>DSCapture - त्रुटि</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>एक अनपेक्षित त्रुटि हुई।</value>
@@ -551,6 +551,33 @@
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>पैलेट क्वांटाइज़र ग्रेस्केल 256 रंग</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>शीर्षक पट्टी और बॉर्डर के बिना सक्रिय विंडो कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>चुने गए आकार में सक्रिय विंडो कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>काला और सफ़ेद बदलकर सक्रिय विंडो कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>मुक्तहस्त क्षेत्र कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>काला और सफ़ेद बदलकर पूरी स्क्रीन कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>कई क्षेत्र कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>पिछला क्षेत्र खिसकाकर कैप्चर करें</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>पिछला कैप्चर दोहराएँ</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>विंडो या कंट्रोल कैप्चर करें</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>रंगत: {0:0.0}°, संतृप्ति: {1:0.0}%, चमक: {2:0.0}%</value>
@@ -670,7 +697,7 @@
     <value>खींचकर छोड़ने वाला अपलोड</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>ShareX से बाहर निकलें</value>
+    <value>DSCapture से बाहर निकलें</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>फ़ाइल अपलोड करें</value>
@@ -898,7 +925,7 @@
     <value>छवि खोलें</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - छवि दर्शक</value>
+    <value>DSCapture - छवि दर्शक</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>बड़ा वर्ग</value>
@@ -922,7 +949,7 @@
     <value>इनपुट</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -949,7 +976,7 @@
     <value>आउटपुट</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>स्वतः पहचानें</value>
@@ -1042,7 +1069,7 @@
     <value>पूर्वावलोकन...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - मुद्रण विकल्प</value>
+    <value>DSCapture - मुद्रण विकल्प</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 दिन</value>
@@ -1390,7 +1417,7 @@
     <value>अपडेट उपलब्ध है</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX अपडेट उपलब्ध है</value>
+    <value>DSCapture अपडेट उपलब्ध है</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>परिवर्तन सूची देखें</value>

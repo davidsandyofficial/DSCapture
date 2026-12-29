@@ -325,10 +325,10 @@
     <value>Налаштування</value>
   </data>
   <data name="HistoryWindows_ShareX_History" xml:space="preserve">
-    <value>ShareX — Історія</value>
+    <value>DSCapture — Історія</value>
   </data>
   <data name="HistoryWindows_ShareX_Image_History" xml:space="preserve">
-    <value>ShareX — Історія зображень</value>
+    <value>DSCapture — Історія зображень</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>Скорочена URL-адреса</value>
@@ -576,7 +576,7 @@
     <value>Час доби</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX — Статистика</value>
+    <value>DSCapture — Статистика</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Сьогодні</value>

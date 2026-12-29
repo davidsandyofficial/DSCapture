@@ -43,7 +43,7 @@
     <value>מחיקה (Delete)</value>
   </data>
   <data name="AnnotationToolbar_DeleteallShiftDelete" xml:space="preserve">
-    <value>מחיקת הכול (Shift+Delete)</value>
+    <value>מחיקת הכול (Ctrl+Shift+Delete)</value>
   </data>
   <data name="AnnotationToolbar_Effectstrength" xml:space="preserve">
     <value>עוצמת אפקט</value>
@@ -373,10 +373,10 @@
     <value>הדבק</value>
   </data>
   <data name="EditorView_PinimagetoscreenCtrlP" xml:space="preserve">
-    <value>הצמדת התמונה למסך (Ctrl+P)</value>
+    <value>הצמדת התמונה למסך (Ctrl+Shift+P)</value>
   </data>
   <data name="EditorView_PrintimageEllipsisCtrlShiftP" xml:space="preserve">
-    <value>הדפסת התמונה... (Ctrl+Shift+P)</value>
+    <value>הדפסת התמונה... (Ctrl+P)</value>
   </data>
   <data name="EditorView_Ratio" xml:space="preserve">
     <value>יחס</value>
@@ -1306,7 +1306,7 @@
     <value>גודל: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - עורך תמונות</value>
+    <value>DSCapture - עורך תמונות</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>רקע:</value>

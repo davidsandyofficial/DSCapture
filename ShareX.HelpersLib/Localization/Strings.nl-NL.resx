@@ -365,7 +365,7 @@
     <value>Standaardkleuren</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Kleurkiezer</value>
+    <value>DSCapture - Kleurkiezer</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Geel %</value>
@@ -431,7 +431,7 @@
     <value>Installeer</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Download ShareX-updates en andere vereiste bestanden.</value>
+    <value>Download DSCapture-updates en andere vereiste bestanden.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Downloaden</value>
@@ -443,12 +443,12 @@
     <value>Ongeldige digitale handtekening</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows kan geen geldige digitale handtekening voor het gedownloade installatieprogramma verifiëren. Het bestand is mogelijk gewijzigd of is mogelijk geen officieel ShareX-installatieprogramma.
+    <value>Windows kan geen geldige digitale handtekening voor het gedownloade installatieprogramma verifiëren. Het bestand is mogelijk gewijzigd of is mogelijk geen officieel DSCapture-installatieprogramma.
 
 Wilt u het toch uitvoeren?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Bestandsdownloader</value>
+    <value>DSCapture - Bestandsdownloader</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Absolute grootte</value>
@@ -505,7 +505,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Foutrapport verzenden</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Fout</value>
+    <value>DSCapture - Fout</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Er is een onverwachte fout opgetreden.</value>
@@ -551,6 +551,33 @@ Wilt u het toch uitvoeren?</value>
   </data>
   <data name="GIFQuality_Grayscale" xml:space="preserve">
     <value>Grijswaarden op basis van 256 kleuren</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowClientArea" xml:space="preserve">
+    <value>Actief venster vastleggen zonder titelbalk en randen</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowCustomSize" xml:space="preserve">
+    <value>Actief venster vastleggen op gekozen grootte</value>
+  </data>
+  <data name="HotkeyType_ActiveWindowReversed" xml:space="preserve">
+    <value>Actief venster vastleggen met zwart en wit verwisseld</value>
+  </data>
+  <data name="HotkeyType_FreehandRegion" xml:space="preserve">
+    <value>Gebied uit de vrije hand vastleggen</value>
+  </data>
+  <data name="HotkeyType_FullscreenReversed" xml:space="preserve">
+    <value>Volledig scherm vastleggen met zwart en wit verwisseld</value>
+  </data>
+  <data name="HotkeyType_MultiRegion" xml:space="preserve">
+    <value>Meerdere gebieden vastleggen</value>
+  </data>
+  <data name="HotkeyType_PanLastRegion" xml:space="preserve">
+    <value>Laatste gebied verplaatsen en vastleggen</value>
+  </data>
+  <data name="HotkeyType_RepeatLastCapture" xml:space="preserve">
+    <value>Laatste opname herhalen</value>
+  </data>
+  <data name="HotkeyType_WindowOrControl" xml:space="preserve">
+    <value>Venster of besturingselement vastleggen</value>
   </data>
   <data name="HSB_ToString_" xml:space="preserve">
     <value>Tint: {0:0.0}°, Verzadiging: {1:0.0}%, Helderheid: {2:0.0}%</value>
@@ -670,7 +697,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Uploaden via slepen</value>
   </data>
   <data name="HotkeyType_ExitShareX" xml:space="preserve">
-    <value>ShareX afsluiten</value>
+    <value>DSCapture afsluiten</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Upload bestand</value>
@@ -898,7 +925,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Afbeelding openen</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Afbeeldingsviewer</value>
+    <value>DSCapture - Afbeeldingsviewer</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Grote vierkant</value>
@@ -922,7 +949,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Invoer</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Annuleer</value>
@@ -949,7 +976,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Uitvoer</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>DSCapture - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Automatisch detect</value>
@@ -1042,7 +1069,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Voorbeeld...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Afdrukopties</value>
+    <value>DSCapture - Afdrukopties</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 dag</value>
@@ -1390,7 +1417,7 @@ Wilt u het toch uitvoeren?</value>
     <value>Update is beschikbaar</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX-update is beschikbaar</value>
+    <value>DSCapture-update is beschikbaar</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Wijzigingslogboek weergeven</value>

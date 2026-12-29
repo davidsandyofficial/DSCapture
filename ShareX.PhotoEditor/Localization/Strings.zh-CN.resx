@@ -1909,7 +1909,7 @@
     <value>置为底层</value>
   </data>
   <data name="EditorCommands_SendToShareX" xml:space="preserve">
-    <value>发送到 ShareX（捕获后任务）</value>
+    <value>发送到 DSCapture（捕获后任务）</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>设置字体大小</value>
@@ -1927,7 +1927,7 @@
     <value>形状 {0}</value>
   </data>
   <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
-    <value>通过 ShareX 共享</value>
+    <value>通过 DSCapture 共享</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>显示</value>
@@ -2047,7 +2047,7 @@
     <value>取消链接图层</value>
   </data>
   <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
-    <value>使用 ShareX 上传</value>
+    <value>使用 DSCapture 上传</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>垂直</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} 像素（{2:0} ppi）   文档：{3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - 照片编辑器 - ShareX</value>
+    <value>{0} - 照片编辑器 - DSCapture</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>不存储</value>
@@ -3385,7 +3385,7 @@
     <value>视图：{0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 照片编辑器</value>
+    <value>DSCapture - 照片编辑器</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>子网格：</value>

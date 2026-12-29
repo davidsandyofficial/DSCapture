@@ -145,6 +145,33 @@ namespace ShareX
                 case HotkeyType.LastRegion:
                     new CaptureLastRegion().Capture(safeTaskSettings);
                     break;
+                case HotkeyType.ActiveWindowClientArea:
+                    new CaptureActiveWindowClientArea().Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.ActiveWindowCustomSize:
+                    new CaptureActiveWindowCustomSize().Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.ActiveWindowReversed:
+                    new CaptureReversed(true).Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.FullscreenReversed:
+                    new CaptureReversed(false).Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.FreehandRegion:
+                    new CaptureRegion { Mode = CaptureRegionMode.Freehand }.Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.MultiRegion:
+                    new CaptureRegion { Mode = CaptureRegionMode.MultiRegion }.Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.WindowOrControl:
+                    new CaptureRegion { Mode = CaptureRegionMode.WindowOrControl }.Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.PanLastRegion:
+                    new CaptureRegion { Mode = CaptureRegionMode.PanLastRegion }.Capture(safeTaskSettings);
+                    break;
+                case HotkeyType.RepeatLastCapture:
+                    CaptureBase.GetRepeatCapture().Capture(safeTaskSettings);
+                    break;
                 case HotkeyType.ScrollingCapture:
                     await OpenScrollingCapture(safeTaskSettings);
                     break;
@@ -717,7 +744,7 @@ namespace ShareX
             }
 
             MessageBoxResult result = MessageBox.Show(Strings.MainForm_tsmiDeleteSelectedFile_Click_Do_you_really_want_to_delete_this_file_,
-                "ShareX - " + Strings.MainForm_tsmiDeleteSelectedFile_Click_File_delete_confirmation,
+                "DSCapture - " + Strings.MainForm_tsmiDeleteSelectedFile_Click_File_delete_confirmation,
                 MessageBoxButtons.YesNo, Strings.FileDeleteConfirmation_DontRemindAgain, out bool dontRemindAgain);
 
             if (result != MessageBoxResult.Yes)
@@ -962,7 +989,7 @@ namespace ShareX
         public static void OpenStats()
         {
             HistoryIntegration.ShowStatsWindow(ApplicationState.HistoryManager,
-                image => UploadManager.RunImageTask(new TaskMetadata(image) { ProcessName = "ShareX" }, TaskSettings.GetDefaultTaskSettings()));
+                image => UploadManager.RunImageTask(new TaskMetadata(image) { ProcessName = "DSCapture" }, TaskSettings.GetDefaultTaskSettings()));
         }
 
         public static void OpenDebugLog()
@@ -1003,7 +1030,7 @@ namespace ShareX
                     if (taskSettings.GeneralSettings.ShowToastNotificationAfterTaskCompleted)
                     {
                         ShowNotificationTip(string.Format(Strings.TaskHelpers_OpenQuickScreenColorPicker_Copied_to_clipboard___0_, text),
-                            "ShareX - " + Strings.ScreenColorPicker);
+                            "DSCapture - " + Strings.ScreenColorPicker);
                     }
                 }
             }
@@ -1437,7 +1464,7 @@ namespace ShareX
             }
             else
             {
-                MessageBox.Show(string.Format(Strings.TaskHelpers_FileDoesNotExist, filePath), "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(string.Format(Strings.TaskHelpers_FileDoesNotExist, filePath), "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -1832,7 +1859,7 @@ namespace ShareX
             if (providers.Count == 0)
             {
                 MessageBox.Show(Strings.TaskHelpers_RemoteStorageNotConfigured,
-                    "ShareX - " + Strings.MainMenuBuilder_RemoteStorageBrowser.TrimEnd('.', '…'),
+                    "DSCapture - " + Strings.MainMenuBuilder_RemoteStorageBrowser.TrimEnd('.', '…'),
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
@@ -2296,7 +2323,7 @@ namespace ShareX
             }
             else
             {
-                MessageBox.Show(Strings.ClipboardDoesNotContainAnImage, "ShareX - " + Strings.PinToScreen, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.ClipboardDoesNotContainAnImage, "DSCapture - " + Strings.PinToScreen, MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -2380,7 +2407,7 @@ namespace ShareX
             if (!Environment.Is64BitOperatingSystem && !taskSettings.CaptureSettings.FFmpegOptions.OverrideCLIPath)
             {
                 MessageBox.Show(Strings.FFmpegOnlySupports64BitOperatingSystems,
-                    "ShareX - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    "DSCapture - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
 
                 return false;
             }
@@ -2390,7 +2417,7 @@ namespace ShareX
             if (!File.Exists(ffmpegPath))
             {
                 MessageBox.Show(Strings.FFmpegDoesNotExistAtTheFollowingPath + "\r\n" + ffmpegPath,
-                    "ShareX - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    "DSCapture - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
 
                 return false;
             }
@@ -2497,6 +2524,15 @@ namespace ShareX
                 HotkeyType.RectangleTransparent => AppIcons.RegionTransparent,
                 HotkeyType.CustomRegion => AppIcons.Crop,
                 HotkeyType.LastRegion => AppIcons.LastRegion,
+                HotkeyType.ActiveWindowClientArea => AppIcons.Window,
+                HotkeyType.ActiveWindowCustomSize => AppIcons.Window,
+                HotkeyType.ActiveWindowReversed => AppIcons.Window,
+                HotkeyType.FullscreenReversed => AppIcons.Fullscreen,
+                HotkeyType.FreehandRegion => AppIcons.Region,
+                HotkeyType.MultiRegion => AppIcons.Region,
+                HotkeyType.WindowOrControl => AppIcons.Window,
+                HotkeyType.PanLastRegion => AppIcons.LastRegion,
+                HotkeyType.RepeatLastCapture => AppIcons.LastRegion,
                 HotkeyType.ScrollingCapture => AppIcons.ScrollingCapture,
                 HotkeyType.AutoCapture => AppIcons.AutoCapture,
                 HotkeyType.StartAutoCapture => AppIcons.CirclePlay,
@@ -2709,7 +2745,7 @@ namespace ShareX
 
                 if (!ApplicationState.DefaultTaskSettings.AfterCaptureJob.HasFlag(AfterCaptureTasks.AddImageEffects) &&
                     MessageBox.Show(Strings.WouldYouLikeToEnableImageEffects,
-                    "ShareX", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == MessageBoxResult.Yes)
+                    "DSCapture", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == MessageBoxResult.Yes)
                 {
                     ApplicationState.DefaultTaskSettings.AfterCaptureJob = ApplicationState.DefaultTaskSettings.AfterCaptureJob.Add(AfterCaptureTasks.AddImageEffects);
                     MainWindowIntegration.RefreshMenus();
@@ -2817,7 +2853,7 @@ namespace ShareX
 
         public static async Task DownloadDevBuild()
         {
-            GitHubUpdateChecker updateChecker = new GitHubUpdateChecker("ShareX", "DevBuilds")
+            GitHubUpdateChecker updateChecker = new GitHubUpdateChecker(Links.ForkOwner, "DevBuilds")
             {
                 IsDev = true,
                 IsPortable = StartupOptions.Portable
@@ -2831,7 +2867,7 @@ namespace ShareX
             }
             else if (updateChecker.Status == UpdateStatus.UpToDate)
             {
-                MessageBox.Show(Strings.ShareXIsUpToDate, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.ShareXIsUpToDate, "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -2932,7 +2968,7 @@ namespace ShareX
             return !string.IsNullOrEmpty(content) && Encoding.UTF8.GetByteCount(content) <= 2952;
         }
 
-        public static void ShowNotificationTip(string text, string title = "ShareX", int duration = -1)
+        public static void ShowNotificationTip(string text, string title = "DSCapture", int duration = -1)
         {
             if (duration < 0)
             {
@@ -2965,14 +3001,14 @@ namespace ShareX
         {
             if (SystemOptions.DisableUpload)
             {
-                MessageBox.Show(Strings.YourSystemAdminDisabledTheUploadFeature, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.YourSystemAdminDisabledTheUploadFeature, "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 return false;
             }
 
             if (ApplicationState.Settings.DisableUpload)
             {
-                MessageBox.Show(Strings.ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled, "DSCapture", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 return false;
             }
